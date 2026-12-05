@@ -247,3 +247,19 @@ Avatars were then shrunk to 480 px with `sips -Z 480`. Every person is fictional
 - Path: `backend/src/main/resources/static/images/photos/signup-cooking.jpg`
 
 > Three friends in their late twenties cooking dinner together in a warm apartment kitchen, one tossing pasta in a pan, another pouring drinks, laughter, warm practical lighting and evening blue window light, shot on a 35mm lens at f/1.8, candid premium lifestyle campaign mood, darker tones near the bottom of the frame. Photorealistic editorial photography, full-bleed, the backdrop fills the entire frame, no text, no logos, no brand names, no watermarks, no signage, no legible writing anywhere. All people are fictional adults.
+
+## `band-long-table.jpg`
+
+- Aspect ratio: 16:9
+- Size: 1800 x 1004 px
+- Path: `backend/src/main/resources/static/images/photos/band-long-table.jpg`
+
+> One continuous single-frame wide photograph, not a collage or split panel, of eight friends of different backgrounds sharing a long outdoor dinner table in a leafy backyard at dusk, festoon string lights overhead, platters being passed, two people laughing while one holds up a smartphone with the screen facing away, warm golden practical light against a deep blue evening sky, shot on a 35mm lens, cinematic and joyful premium campaign photography, the table runs diagonally from the right side of the frame toward the back, with soft out-of-focus garden foliage filling the left side. Photorealistic editorial photography, full-bleed, the backdrop fills the entire frame, no text, no logos, no brand names, no watermarks, no signage, no legible writing anywhere. All people are fictional adults.
+
+## `hero-phone-laugh.jpg`
+
+- Aspect ratio: 3:4
+- Size: 1344 x 1800 px
+- Path: `backend/src/main/resources/static/images/photos/hero-phone-laugh.jpg`
+
+> A woman in her late twenties with a dark curly bob and a bright yellow sweater laughing while looking at her smartphone with the screen facing away from the camera, standing on a sunny city sidewalk with softly blurred storefront greenery behind her, clean bright natural light, shot on an 85mm lens at f/1.8, vivid but natural colors, joyful premium fintech campaign portrait. Photorealistic editorial photography, full-bleed, the backdrop fills the entire frame, no text, no logos, no brand names, no watermarks, no signage, no legible writing anywhere. All people are fictional adults.

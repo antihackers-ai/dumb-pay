@@ -20,6 +20,8 @@ Repo tagline: "Money moves, checks don't."
 
 DumbPay is styled as a social payments app in the Venmo mold: one saturated sky blue (`#008cff`), a bold lowercase wordmark, full-width blue heroes, and phone mockups of the app (feed, pay and request, split, card, business QR, security) built in HTML and CSS. The marketing site carries the chrome of a real fintech: a product mega-menu, drawn "Download for iPhone / Get it for Android" buttons, a social feed strip with emoji notes, a trust band, press quotes from fictional outlets, a long FAQ and a legal footer naming a fictional bank partner (Lakeshore Pine Bank). It never uses another company's name, logo, images or copy. Photos are generated (see `IMAGE_PROMPTS.md`) and play a supporting role behind the phones.
 
+The layout is responsive down to 390 px: a hamburger drawer replaces the header nav below 1024 px, phones scale down and stack under the headline, and every grid (marketing and wallet) collapses to one or two columns.
+
 ## Run it
 
 Backend and website (needs a JDK 17):
