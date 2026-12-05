@@ -10,103 +10,135 @@
 </head>
 <body>
   <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
-
   <header class="site-header">
     <div class="site-header-inner">
-      <a href="/" class="wordmark" data-wordmark aria-label="DumbPay home"></a>
-      <nav class="site-nav"><a href="/how-it-works" class="active">How it works</a><a href="/card">Card</a><a href="/business">Business</a><a href="/security">Security</a><a href="/help">Help</a></nav>
+      <a href="/" class="wordmark" aria-label="DumbPay home">dumbpay</a>
+      <nav class="site-nav">
+        <div class="mega" tabindex="0">
+          <span class="mega-trigger">Product<svg viewBox="0 0 12 12"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <div class="mega-panel">
+            <div class="mega-grid"><a class="mega-item" href="/how-it-works"><span class="mega-icon"><span data-icon="send"></span></span><span><strong>Send to friends</strong><small>Pay and request in a tap</small></span></a><a class="mega-item" href="/how-it-works#split"><span class="mega-icon"><span data-icon="split"></span></span><span><strong>Split a bill</strong><small>Everyone pays their share</small></span></a><a class="mega-item" href="/business#pay"><span class="mega-icon"><span data-icon="cart"></span></span><span><strong>Pay businesses</strong><small>Shops, trucks and makers</small></span></a><a class="mega-item" href="/card"><span class="mega-icon"><span data-icon="card"></span></span><span><strong>DumbPay Card</strong><small>Spend your balance anywhere</small></span></a><a class="mega-item" href="/business"><span class="mega-icon"><span data-icon="bank"></span></span><span><strong>DumbPay for Business</strong><small>Get paid by your regulars</small></span></a><a class="mega-item" href="/security"><span class="mega-icon"><span data-icon="shield"></span></span><span><strong>Safety and security</strong><small>How we protect your money</small></span></a></div>
+            <a class="mega-promo" href="/how-it-works#split"><figure class="photo "><img src="/images/photos/hero-friends-dinner.jpg" alt="Friends at dinner" onerror="this.remove()"></figure><span><b>New: split by item</b><small>Snap the receipt, tap who had what.</small></span></a>
+          </div>
+        </div>
+        <a href="/how-it-works" class="active">How it works</a><a href="/card">Card</a><a href="/business">Business</a><a href="/security">Safety</a><a href="/help">Help</a>
+      </nav>
       <div class="site-header-actions">
-        <a href="/signin">Log in</a>
-        <a href="/signup" class="button button-brand button-small">Sign up free</a>
+        <a href="/signin" class="login-link">Log in</a>
+        <a href="/signup" class="button button-brand button-small">Get DumbPay</a>
       </div>
     </div>
   </header>
-
   <main>
-    <section class="page-hero">
-      <div>
-        <span class="eyebrow"><b>Guide</b> Set up in about two minutes</span>
-        <h1>Pay friends like<br><span>you&apos;re texting them.</span></h1>
-        <p class="hero-lede">Add your bank once, find your friends, and send money in a couple of taps. Here&apos;s everything DumbPay does, start to finish.</p>
-        <div class="hero-actions"><a href="/signup" class="button button-ink">Create your account</a><a href="/demo" class="button button-ghost">Try the sample wallet</a></div>
-      </div>
-      <figure class="photo "><img src="/images/photos/how-hero-cafe.jpg" alt="A woman smiling at her phone in a bright café" onerror="this.remove()"></figure>
-    </section>
-
-    <section class="section">
-      <div class="row-feature">
-        <div>
-          <div class="step-number">1</div>
-          <h3>Sign up and link your bank.</h3>
-          <p>Create a username, then connect a checking account or debit card to move money in and out of your DumbPay balance.</p>
-          <ul class="check-list"><li><span data-icon="check"></span><span>Free to open, no minimum balance</span></li><li><span data-icon="check"></span><span>Verify your identity in the app in minutes</span></li><li><span data-icon="check"></span><span>Add a backup card for when your balance runs low</span></li></ul>
-        </div>
-        <div class="ui-mock"><div class="ui-mock-card"><div class="label">DumbPay balance</div><div class="big">$1,284.50</div>
-          <div class="ui-mock-row"><span data-icon="bank"></span>Checking •••• 4821<span class="pill">Linked</span></div>
-          <div class="ui-mock-row"><span data-icon="card"></span>DumbPay Card<span class="pill">Active</span></div>
-          <div class="ui-mock-row"><span data-icon="shield"></span>Identity check<span class="pill">Verified</span></div></div></div>
-      </div>
-      <div class="row-feature flip">
-        <div>
-          <div class="step-number">2</div>
-          <h3>Find friends and pay in a tap.</h3>
-          <p>Search by name, username or phone. Add a note so everyone remembers what it was for, then choose who can see it.</p>
-          <ul class="check-list"><li><span data-icon="check"></span><span>Payments land in seconds</span></li><li><span data-icon="check"></span><span>Notes, likes and comments on every payment</span></li><li><span data-icon="check"></span><span>Keep any payment private with one switch</span></li></ul>
-        </div>
-        <figure class="photo "><img src="/images/photos/how-friends-couch.jpg" alt="Friends on a sofa sharing takeout and a phone" onerror="this.remove()"></figure>
-      </div>
-      <div class="row-feature" id="split">
-        <div>
-          <div class="step-number">3</div>
-          <h3>Split anything, with anyone.</h3>
-          <p>Enter the total, pick your people and DumbPay sends each person their share. Watch the requests get paid in real time.</p>
-          <ul class="check-list"><li><span data-icon="check"></span><span>Split evenly or by item</span></li><li><span data-icon="check"></span><span>Gentle reminders, so you never have to ask twice</span></li><li><span data-icon="check"></span><span>Running splits for trips and shared homes</span></li></ul>
-        </div>
-        <div class="ui-mock"><div class="ui-mock-card"><div class="label">Birthday dinner · split 4 ways</div><div class="big">$248.60</div>
-          <div class="ui-mock-row"><span data-person="jordan-reyes" data-size="30"></span>Jordan Reyes<span class="pill">Paid</span></div>
-          <div class="ui-mock-row"><span data-person="priya-patel" data-size="30"></span>Priya Patel<span class="pill">Paid</span></div>
-          <div class="ui-mock-row"><span data-person="sam-okafor" data-size="30"></span>Sam Okafor<span class="pill wait">Pending</span></div></div></div>
-      </div>
-      <div class="row-feature flip">
-        <div>
-          <div class="step-number">4</div>
-          <h3>Cash out or spend it.</h3>
-          <p>Move your balance to the bank for free in one to three business days, or instantly for a small fee. Or spend it anywhere with the DumbPay Card.</p>
-          <ul class="check-list"><li><span data-icon="check"></span><span>Free standard transfers</span></li><li><span data-icon="check"></span><span>Instant transfers in minutes</span></li><li><span data-icon="check"></span><span>Spend your balance with the DumbPay Card</span></li></ul>
-        </div>
-        <figure class="photo "><img src="/images/photos/card-wallet-hand.jpg" alt="A hand sliding a black card out of a leather cardholder" onerror="this.remove()"></figure>
+    <section class="hero-blue compact">
+      <div class="hero-blue-inner">
+        <div class="hero-copy"><h1>Pay friends like you text them.</h1><p>Add your bank once, find your friends, and send money in a couple of taps. Here&apos;s how DumbPay works, start to finish.</p><div class="store-buttons light">
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download for</small>iPhone</span></a>
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><circle cx="12" cy="18" r="1"/><path d="M9 5.5h6"/></svg><span><small>Get it for</small>Android</span></a>
+    </div></div>
+        <div class="hero-phones single"><div class="phone phone-front"><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-top"><span class="avatar " style="--size:28px;--avatar:#0B6BFF"><span>MC</span><img src="/images/photos/avatar-maya-chen.jpg" alt="" onerror="this.remove()"></span><span class="ui-wordmark">dumbpay</span><span class="ui-top-icons"><span data-icon="search"></span><span data-icon="bell"></span></span></div>
+      <div class="ui-chips"><span class="active">Friends</span><span>Everyone</span><span>Mine</span></div>
+      <div class="ui-feed"><div class="ui-feed-item"><span class="avatar " style="--size:34px;--avatar:#047857"><span>AM</span><img src="/images/photos/avatar-ava-martin.jpg" alt="" onerror="this.remove()"></span><div><p><b>Ava</b> paid <b>Jordan</b></p>
+        <span class="ui-meta">2m · <span data-icon="globe"></span></span><p class="ui-note">🍕 Pizza night</p>
+        <span class="ui-social"><span data-icon="heart"></span>12<i></i><span data-icon="comment"></span>3</span></div></div><div class="ui-feed-item"><span class="avatar " style="--size:34px;--avatar:#B45309"><span>SO</span><img src="/images/photos/avatar-sam-okafor.jpg" alt="" onerror="this.remove()"></span><div><p><b>Sam</b> paid <b>Maya</b></p>
+        <span class="ui-meta">18m · <span data-icon="globe"></span></span><p class="ui-note">🎂 Birthday dinner, your share</p>
+        <span class="ui-social"><span data-icon="heart"></span>9<i></i><span data-icon="comment"></span>4</span></div></div><div class="ui-feed-item"><span class="avatar " style="--size:34px;--avatar:#7C3AED"><span>PP</span><img src="/images/photos/avatar-priya-patel.jpg" alt="" onerror="this.remove()"></span><div><p><b>Priya</b> paid <b>Zoe</b></p>
+        <span class="ui-meta">41m · <span data-icon="globe"></span></span><p class="ui-note">🎟️ Concert tickets</p>
+        <span class="ui-social"><span data-icon="heart"></span>6<i></i><span data-icon="comment"></span>1</span></div></div><div class="ui-feed-item"><span class="avatar " style="--size:34px;--avatar:#BE123C"><span>LF</span><img src="/images/photos/avatar-lena-fischer.jpg" alt="" onerror="this.remove()"></span><div><p><b>Lena</b> paid <b>Theo</b></p>
+        <span class="ui-meta">1h · <span data-icon="globe"></span></span><p class="ui-note">🎾 Pickleball court, Saturday</p>
+        <span class="ui-social"><span data-icon="heart"></span>2<i></i><span data-icon="comment"></span>0</span></div></div><div class="ui-feed-item"><span class="avatar " style="--size:34px;--avatar:#9333EA"><span>NK</span><img src="/images/photos/avatar-noah-kim.jpg" alt="" onerror="this.remove()"></span><div><p><b>Noah</b> paid <b>Marcus</b></p>
+        <span class="ui-meta">3h · <span data-icon="globe"></span></span><p class="ui-note">🚚 Moving van, half</p>
+        <span class="ui-social"><span data-icon="heart"></span>4<i></i><span data-icon="comment"></span>2</span></div></div><div class="ui-feed-item"><span class="avatar " style="--size:34px;--avatar:#0B6BFF"><span>MC</span><img src="/images/photos/avatar-maya-chen.jpg" alt="" onerror="this.remove()"></span><div><p><b>Maya</b> paid <b>Priya</b></p>
+        <span class="ui-meta">5h · <span data-icon="globe"></span></span><p class="ui-note">🛒 Cabin groceries</p>
+        <span class="ui-social"><span data-icon="heart"></span>5<i></i><span data-icon="comment"></span>2</span></div></div></div><div class="ui-tabbar"><span class="ui-tab active"><span data-icon="home"></span>Home</span><span class="ui-tab "><span data-icon="card"></span>Card</span><span class="ui-pay-fab">$ Pay / Request</span><span class="ui-tab "><span data-icon="activity"></span>Activity</span><span class="ui-tab "><span data-icon="friends"></span>Me</span></div></div></div><div class="bubble bubble-top"><span class="avatar " style="--size:36px;--avatar:#B45309"><span>SO</span><img src="/images/photos/avatar-sam-okafor.jpg" alt="" onerror="this.remove()"></span><div><b>Sam paid you $48.75</b><span>🎂 Birthday dinner, your share</span></div></div></div>
       </div>
     </section>
-
-    <section class="section" style="padding-top:0">
-      <div class="section-head"><div class="section-kicker">Questions</div><h2>Good to know.</h2></div>
-      <div class="faq">
-        <details open><summary>How long does a payment take?</summary><p>Payments between DumbPay accounts arrive in seconds. Transfers to your bank take one to three business days, or a few minutes with instant transfer.</p></details>
-        <details><summary>Does it cost anything to send money?</summary><p>Sending from your DumbPay balance, linked bank or debit card is free. Credit cards carry a 3% fee, shown before you pay.</p></details>
-        <details><summary>Can I cancel a payment?</summary><p>Payments to friends are instant, so they can&apos;t be cancelled. Only pay people you know, and check the username before you tap Pay.</p></details>
-        <details><summary>Who can see my payments?</summary><p>You choose for each payment: everyone, friends, or only the two of you. Amounts are never shown on the public feed.</p></details>
-        <details><summary>Is there a limit on how much I can send?</summary><p>New accounts can send up to $1,000 a week. Verify your identity to raise it to $5,000 a payment.</p></details>
-      </div>
+    <section class="features">
+      <div class="feature-row ">
+      <div class="feature-copy"><div class="kicker">Step 1</div><h2>Sign up and link your bank.</h2><p>Create a username, then connect a checking account or debit card to move money in and out of your DumbPay balance.</p><ul class="check-list"><li><span data-icon="check"></span><span>Free to open, no minimum balance</span></li><li><span data-icon="check"></span><span>Verify your identity in minutes</span></li><li><span data-icon="check"></span><span>Add a backup card for when your balance runs low</span></li></ul></div>
+      <div class="feature-visual"><div class="phone-photo "><figure class="photo "><img src="/images/photos/how-hero-cafe.jpg" alt="A woman smiling at her phone in a café" onerror="this.remove()"></figure><div class="phone "><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span>‹</span><b>Security</b><span></span></div>
+      <div class="ui-shield"><span data-icon="shield"></span><b>Your account is protected</b><span>5 of 5 protections on</span></div>
+      <div class="ui-toggle-row"><span data-icon="lock"></span><span>App PIN</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="eye"></span><span>Face unlock</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="shield"></span><span>Two-step sign-in</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="bell"></span><span>Payment alerts</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="globe"></span><span>Private payments by default</span><i class="ui-switch off"></i></div>
+      <div class="ui-section-label">Signed in</div>
+      <div class="ui-merchant"><span class="ui-emoji">📱</span><div><b>This phone</b><span>Active now</span></div></div>
+      <div class="ui-merchant"><span class="ui-emoji">💻</span><div><b>Web wallet</b><span>2 hours ago</span></div></div></div></div></div></div>
+    </div>
+      <div class="feature-row flip">
+      <div class="feature-copy"><div class="kicker">Step 2</div><h2>Find friends and pay in a tap.</h2><p>Search by name, username or phone. Add a note so everyone remembers what it was for, then choose who can see it.</p><ul class="check-list"><li><span data-icon="check"></span><span>Payments land in seconds</span></li><li><span data-icon="check"></span><span>Notes, likes and comments on every payment</span></li><li><span data-icon="check"></span><span>Keep any payment private</span></li></ul></div>
+      <div class="feature-visual"><div class="phone-photo "><figure class="photo "><img src="/images/photos/how-friends-couch.jpg" alt="Friends on a sofa sharing a phone" onerror="this.remove()"></figure><div class="phone "><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span>✕</span><b>Pay &amp; Request</b><span></span></div>
+      <div class="ui-recipient"><span class="avatar " style="--size:36px;--avatar:#047857"><span>AM</span><img src="/images/photos/avatar-ava-martin.jpg" alt="" onerror="this.remove()"></span><div><b>Ava Martin</b><span>@ava-martin</span></div></div>
+      <div class="ui-amount"><sup>$</sup>18</div>
+      <div class="ui-note-field">🍿 Movie night</div>
+      <div class="ui-privacy"><span data-icon="friends"></span>Friends</div>
+      <div class="ui-keypad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>.</span><span>0</span><span>⌫</span></div>
+      <div class="ui-pay-buttons"><span class="ui-button-outline">Request</span><span class="ui-button">Pay</span></div></div></div></div></div>
+    </div>
+      <div id="split"></div>
+      <div class="feature-row ">
+      <div class="feature-copy"><div class="kicker">Step 3</div><h2>Split anything, with anyone.</h2><p>Enter the total, pick your people and DumbPay sends each person their share. Watch the requests get paid in real time.</p><ul class="check-list"><li><span data-icon="check"></span><span>Split evenly or by item</span></li><li><span data-icon="check"></span><span>Reminders, so you never have to ask twice</span></li><li><span data-icon="check"></span><span>Running splits for trips and shared homes</span></li></ul></div>
+      <div class="feature-visual"><div class="phone-photo "><figure class="photo "><img src="/images/photos/hero-friends-dinner.jpg" alt="Friends laughing at dinner" onerror="this.remove()"></figure><div class="phone "><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span>‹</span><b>Split a bill</b><span></span></div>
+      <div class="ui-split-hero"><span>🎂 Birthday dinner</span><div class="ui-split-total">$248.60</div><small>Split 4 ways · $62.15 each</small>
+      <div class="ui-progress"><i style="width:75%"></i></div><small>3 of 4 paid</small></div>
+      <div class="ui-shares"><div class="ui-share"><span class="avatar " style="--size:30px;--avatar:#0B6BFF"><span>MC</span><img src="/images/photos/avatar-maya-chen.jpg" alt="" onerror="this.remove()"></span><b>You</b><span class="ui-share-amount">$62.15</span><span class="ui-pill paid">Paid</span></div><div class="ui-share"><span class="avatar " style="--size:30px;--avatar:#0F766E"><span>JR</span><img src="/images/photos/avatar-jordan-reyes.jpg" alt="" onerror="this.remove()"></span><b>Jordan</b><span class="ui-share-amount">$62.15</span><span class="ui-pill paid">Paid</span></div><div class="ui-share"><span class="avatar " style="--size:30px;--avatar:#7C3AED"><span>PP</span><img src="/images/photos/avatar-priya-patel.jpg" alt="" onerror="this.remove()"></span><b>Priya</b><span class="ui-share-amount">$62.15</span><span class="ui-pill paid">Paid</span></div><div class="ui-share"><span class="avatar " style="--size:30px;--avatar:#B45309"><span>SO</span><img src="/images/photos/avatar-sam-okafor.jpg" alt="" onerror="this.remove()"></span><b>Sam</b><span class="ui-share-amount">$62.15</span><span class="ui-pill wait">Pending</span></div></div>
+      <div class="ui-pay-buttons single"><span class="ui-button">Remind Sam</span></div></div></div></div></div>
+    </div>
+      <div class="feature-row flip">
+      <div class="feature-copy"><div class="kicker">Step 4</div><h2>Cash out or spend it.</h2><p>Move your balance to the bank for free in one to three business days, or instantly for a small fee. Or spend it with the DumbPay Card.</p><ul class="check-list"><li><span data-icon="check"></span><span>Free standard transfers</span></li><li><span data-icon="check"></span><span>Instant transfers in minutes</span></li><li><span data-icon="check"></span><span>Spend anywhere with the card</span></li></ul></div>
+      <div class="feature-visual"><div class="phone-photo "><figure class="photo "><img src="/images/photos/card-wallet-hand.jpg" alt="A hand sliding a card out of a cardholder" onerror="this.remove()"></figure><div class="phone "><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span></span><b>DumbPay Card</b><span><span data-icon="settings"></span></span></div>
+      <div class="ui-card"><span class="ui-card-mark">dumbpay</span><span class="ui-card-chip"></span><span class="ui-card-number">•••• 4821</span><span class="ui-card-name">MAYA CHEN</span></div>
+      <div class="ui-card-balance"><span>Available</span><b>$1,284.50</b></div>
+      <div class="ui-toggle-row"><span><span data-icon="snow"></span>Freeze card</span><i class="ui-switch"></i></div>
+      <div class="ui-section-label">Recent</div>
+      <div class="ui-merchant"><span class="ui-emoji">🛒</span><div><b>Corner Market</b><span>Groceries</span></div><b>−$23.18</b></div><div class="ui-merchant"><span class="ui-emoji">☕</span><div><b>Bluebird Coffee</b><span>Food and drink</span></div><b>−$5.40</b></div><div class="ui-merchant"><span class="ui-emoji">🚆</span><div><b>Northside Transit</b><span>Transport</span></div><b>−$2.75</b></div><div class="ui-merchant"><span class="ui-emoji">🎬</span><div><b>Lumen Cinema</b><span>Entertainment</span></div><b>−$16.50</b></div><div class="ui-tabbar"><span class="ui-tab "><span data-icon="home"></span>Home</span><span class="ui-tab active"><span data-icon="card"></span>Card</span><span class="ui-pay-fab">$ Pay / Request</span><span class="ui-tab "><span data-icon="activity"></span>Activity</span><span class="ui-tab "><span data-icon="friends"></span>Me</span></div></div></div></div></div>
+    </div>
     </section>
-
+    <section class="section faq-section">
+      <div class="section-head"><h2>Good to know.</h2></div>
+      <div class="faq"><details open><summary>What is DumbPay?</summary><p>A free app for paying and requesting money from friends, splitting bills, paying businesses and spending your balance with the DumbPay Card.</p></details><details><summary>How do I send money?</summary><p>Tap Pay / Request, pick a friend, enter an amount and a note, and tap Pay. The money lands in their DumbPay balance in seconds.</p></details><details><summary>Does DumbPay cost anything?</summary><p>Sending from your balance, bank or debit card is free. Credit card payments cost 3%. Instant transfers to your bank cost 1.75%.</p></details><details><summary>How do I split a bill?</summary><p>Tap Split, enter the total, choose your friends and DumbPay sends each person a request for their share.</p></details><details><summary>Who can see my payments?</summary><p>You choose for every payment: everyone, friends, or just the two of you. Amounts never appear on the public feed.</p></details><details><summary>How long do transfers to my bank take?</summary><p>Standard transfers are free and take 1 to 3 business days. Instant transfers usually arrive within 30 minutes.</p></details></div>
+    </section>
+    <section class="cta-blue"><div class="cta-blue-inner">
+      <div><h2>Get DumbPay and start splitting.</h2><p>Free to download. Free to send to friends from your balance, bank or debit card.</p><div class="store-buttons light">
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download for</small>iPhone</span></a>
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><circle cx="12" cy="18" r="1"/><path d="M9 5.5h6"/></svg><span><small>Get it for</small>Android</span></a>
+    </div><a href="/demo" class="text-link light">Or open the web wallet <span data-icon="arrowRight"></span></a></div>
+      <div class="cta-phone"><div class="phone phone-tilt"><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span>✕</span><b>Pay &amp; Request</b><span></span></div>
+      <div class="ui-recipient"><span class="avatar " style="--size:36px;--avatar:#7C3AED"><span>PP</span><img src="/images/photos/avatar-priya-patel.jpg" alt="" onerror="this.remove()"></span><div><b>Priya Patel</b><span>@priya-patel</span></div></div>
+      <div class="ui-amount"><sup>$</sup>45</div>
+      <div class="ui-note-field">🎟️ Concert tickets</div>
+      <div class="ui-privacy"><span data-icon="friends"></span>Friends</div>
+      <div class="ui-keypad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>.</span><span>0</span><span>⌫</span></div>
+      <div class="ui-pay-buttons"><span class="ui-button-outline">Request</span><span class="ui-button">Pay</span></div></div></div></div>
+    </div></section>
   </main>
-
   <footer class="site-footer">
     <div class="site-footer-inner">
       <div class="site-footer-brand">
-        <span class="wordmark" data-wordmark></span>
-        <p>Split the bill, keep the friends. A sample payments app by Antihackers.</p>
+        <a href="/" class="wordmark">dumbpay</a>
+        <p>Split the bill, keep the friends.</p>
+        <div class="store-buttons dark">
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download for</small>iPhone</span></a>
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><circle cx="12" cy="18" r="1"/><path d="M9 5.5h6"/></svg><span><small>Get it for</small>Android</span></a>
+    </div>
       </div>
-      <div><h4>Product</h4><ul><li><a href="/how-it-works">How it works</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li></ul></div>
-      <div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Stories</a></li><li><a href="/help">Business help</a></li></ul></div>
-      <div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Security</a></li><li><a href="/help#fees">Fees</a></li><li><a href="/help#contact">Contact us</a></li></ul></div>
+      <div><h4>DumbPay</h4><ul><li><a href="/how-it-works">About us</a></li><li><a href="/help">Careers</a></li><li><a href="/help">Newsroom</a></li><li><a href="/help">Blog</a></li><li><a href="/help">Accessibility</a></li></ul></div><div><h4>Personal</h4><ul><li><a href="/how-it-works">Send and request</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li><li><a href="/help#fees">Fees</a></li></ul></div><div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Customer stories</a></li><li><a href="/help">Business help</a></li></ul></div><div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Safety</a></li><li><a href="/security#report">Report a scam</a></li><li><a href="/help#contact">Contact us</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/help">User agreement</a></li><li><a href="/help">Privacy notice</a></li><li><a href="/card#fees">Card terms</a></li><li><a href="/help">Licenses</a></li><li><a href="/help">Cookies</a></li></ul></div>
     </div>
     <div class="site-footer-legal">
-      <span>© 2026 DumbPay. A sample app by Antihackers. DumbPay is not a bank.</span>
-      <span>Every person, payment and balance here is made up. No real money moves.</span>
+      <p>DumbPay is a sample product built by Antihackers to demonstrate security scanning. It is not a bank, money transmitter or real payment service. No real money moves, no account is real, and every person, balance, payment and business shown here is made up.</p><p>In this sample, banking services are described as provided by Lakeshore Pine Bank, a fictional bank partner, and the DumbPay Card is described as issued by Lakeshore Pine Bank. Neither exists. DumbPay balances are not deposits and are not insured by any government agency.</p><p>Fees: sending money from your DumbPay balance, linked bank account or debit card is free. Sending with a credit card costs 3% of the payment. Instant transfers to a bank cost 1.75% (minimum $0.25, maximum $25). Businesses pay 1.9% + $0.10 per payment received on the Starter plan. Out-of-network ATM withdrawals with the DumbPay Card cost $2.50. See the Fees page for the full list.</p><p>Payment and transfer times are illustrative. Payments between DumbPay accounts usually arrive in seconds. Instant transfers usually arrive within 30 minutes; standard transfers take 1 to 3 business days. Weekly sending limits apply until you verify your identity.</p><p>Press quotes on this site are from fictional outlets. Customer names and stories are invented for the demo. iPhone and Android are trademarks of their respective owners; this sample is not affiliated with them. DumbPay is not affiliated with any real payment company.</p>
+      <div class="site-footer-bottom"><span>© 2026 DumbPay, a sample by Antihackers. Not a bank. Not licensed. Sample only.</span><span>Lakeshore Pine Bank is fictional · No real money moves</span></div>
     </div>
   </footer>
-
   <script src="/js/common.js"></script>
   <script src="/js/landing.js"></script>
 </body>

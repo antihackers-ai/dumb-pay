@@ -55,18 +55,18 @@ class WalletStore {
         val now = Instant.now()
         fun ago(minutes: Long) = now.minus(Duration.ofMinutes(minutes))
         val seedPayments = listOf(
-            listOf("jordan-reyes", "maya-chen", "3150", "Tacos and a very long walk home", "4", "public", "3", "1"),
-            listOf("maya-chen", "priya-patel", "6400", "Half of the cabin groceries", "38", "friends", "5", "2"),
-            listOf("lena-fischer", "theo-brooks", "2200", "Pickleball court, Saturday", "52", "public", "2", "0"),
-            listOf("sam-okafor", "maya-chen", "4875", "Birthday dinner, your share", "95", "public", "9", "4"),
-            listOf("ava-martin", "noah-kim", "120000", "December rent", "180", "private", "0", "0"),
-            listOf("maya-chen", "zoe-alvarez", "1800", "Plant sitting. They all lived", "240", "public", "12", "3"),
-            listOf("marcus-bell", "jordan-reyes", "2500", "Fantasy league buy-in", "320", "public", "6", "7"),
-            listOf("priya-patel", "maya-chen", "9200", "Concert tickets", "600", "friends", "4", "1"),
-            listOf("noah-kim", "lena-fischer", "3600", "Moving van, half", "1440", "public", "1", "0"),
-            listOf("maya-chen", "jordan-reyes", "640", "Coffee run", "2100", "public", "2", "0"),
-            listOf("theo-brooks", "sam-okafor", "1500", "Climbing gym day pass", "2900", "public", "3", "1"),
-            listOf("zoe-alvarez", "maya-chen", "2733", "Electric bill, split three ways", "4300", "public", "1", "0"),
+            listOf("jordan-reyes", "maya-chen", "3150", "🌮 Tacos and a very long walk home", "4", "public", "3", "1"),
+            listOf("maya-chen", "priya-patel", "6400", "🛒 Half of the cabin groceries", "38", "friends", "5", "2"),
+            listOf("lena-fischer", "theo-brooks", "2200", "🎾 Pickleball court, Saturday", "52", "public", "2", "0"),
+            listOf("sam-okafor", "maya-chen", "4875", "🎂 Birthday dinner, your share", "95", "public", "9", "4"),
+            listOf("ava-martin", "noah-kim", "120000", "🏠 December rent", "180", "private", "0", "0"),
+            listOf("maya-chen", "zoe-alvarez", "1800", "🪴 Plant sitting. They all lived", "240", "public", "12", "3"),
+            listOf("marcus-bell", "jordan-reyes", "2500", "🏈 Fantasy league buy-in", "320", "public", "6", "7"),
+            listOf("priya-patel", "maya-chen", "9200", "🎟️ Concert tickets", "600", "friends", "4", "1"),
+            listOf("noah-kim", "lena-fischer", "3600", "🚚 Moving van, half", "1440", "public", "1", "0"),
+            listOf("maya-chen", "jordan-reyes", "640", "☕ Coffee run", "2100", "public", "2", "0"),
+            listOf("theo-brooks", "sam-okafor", "1500", "🧗 Climbing gym day pass", "2900", "public", "3", "1"),
+            listOf("zoe-alvarez", "maya-chen", "2733", "⚡ Electric bill, split three ways", "4300", "public", "1", "0"),
         )
         val commentPool = listOf(
             "Worth every penny", "Next round is on me", "Thank you!!", "Best night in ages", "You're the best",
@@ -93,10 +93,10 @@ class WalletStore {
         }
 
         val history = listOf(
-            "Brunch at the corner place", "Concert parking", "Gas for the drive up", "Book club snacks", "Wedding gift, group pot",
-            "Internet bill", "Dog walking", "Farmers market haul", "Bowling night", "Cabin deposit", "Takeout Thursday",
-            "Haircut tip I owed you", "Ferry tickets", "Grocery run", "Trivia night tab", "Electric bill", "Ski rental",
-            "Movie night", "Running club dues", "Housewarming flowers", "Late-night pizza", "Museum tickets",
+            "🥞 Brunch at the corner place", "Concert parking", "⛽ Gas for the drive up", "Book club snacks", "🎁 Wedding gift, group pot",
+            "Internet bill", "Dog walking", "Farmers market haul", "🎳 Bowling night", "Cabin deposit", "🥡 Takeout Thursday",
+            "Haircut tip I owed you", "⛴️ Ferry tickets", "Grocery run", "Trivia night tab", "Electric bill", "Ski rental",
+            "🍿 Movie night", "Running club dues", "Housewarming flowers", "🍕 Late-night pizza", "Museum tickets",
         )
         val friendsOfMaya = handles.filter { it != "maya-chen" }
         history.forEachIndexed { index, note ->
@@ -116,9 +116,9 @@ class WalletStore {
             )
         }
 
-        requests.add(MoneyRequest(newId(), "lena-fischer", "maya-chen", 4250, "Ski lift tickets", ago(70)))
-        requests.add(MoneyRequest(newId(), "noah-kim", "maya-chen", 1199, "Streaming, this month", ago(1500)))
-        requests.add(MoneyRequest(newId(), "maya-chen", "theo-brooks", 2600, "Thai takeout", ago(400)))
+        requests.add(MoneyRequest(newId(), "lena-fischer", "maya-chen", 4250, "⛷️ Ski lift tickets", ago(70)))
+        requests.add(MoneyRequest(newId(), "noah-kim", "maya-chen", 1199, "📺 Streaming, this month", ago(1500)))
+        requests.add(MoneyRequest(newId(), "maya-chen", "theo-brooks", 2600, "🍜 Thai takeout", ago(400)))
 
         cardActivity.add(CardActivity("Corner Market", "Groceries", 2318, ago(90)))
         cardActivity.add(CardActivity("Northside Transit", "Transport", 275, ago(420)))

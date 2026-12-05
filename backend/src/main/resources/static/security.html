@@ -3,83 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Security | DumbPay</title>
+  <title>Safety and security | DumbPay</title>
   <meta name="description" content="A sample peer-to-peer payments app by Antihackers, with security mistakes left in on purpose.">
   <link rel="icon" href="/favicon.svg">
   <link rel="stylesheet" href="/css/dumbpay.css">
 </head>
 <body>
   <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
-
   <header class="site-header">
     <div class="site-header-inner">
-      <a href="/" class="wordmark" data-wordmark aria-label="DumbPay home"></a>
-      <nav class="site-nav"><a href="/how-it-works">How it works</a><a href="/card">Card</a><a href="/business">Business</a><a href="/security" class="active">Security</a><a href="/help">Help</a></nav>
+      <a href="/" class="wordmark" aria-label="DumbPay home">dumbpay</a>
+      <nav class="site-nav">
+        <div class="mega" tabindex="0">
+          <span class="mega-trigger">Product<svg viewBox="0 0 12 12"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <div class="mega-panel">
+            <div class="mega-grid"><a class="mega-item" href="/how-it-works"><span class="mega-icon"><span data-icon="send"></span></span><span><strong>Send to friends</strong><small>Pay and request in a tap</small></span></a><a class="mega-item" href="/how-it-works#split"><span class="mega-icon"><span data-icon="split"></span></span><span><strong>Split a bill</strong><small>Everyone pays their share</small></span></a><a class="mega-item" href="/business#pay"><span class="mega-icon"><span data-icon="cart"></span></span><span><strong>Pay businesses</strong><small>Shops, trucks and makers</small></span></a><a class="mega-item" href="/card"><span class="mega-icon"><span data-icon="card"></span></span><span><strong>DumbPay Card</strong><small>Spend your balance anywhere</small></span></a><a class="mega-item" href="/business"><span class="mega-icon"><span data-icon="bank"></span></span><span><strong>DumbPay for Business</strong><small>Get paid by your regulars</small></span></a><a class="mega-item" href="/security"><span class="mega-icon"><span data-icon="shield"></span></span><span><strong>Safety and security</strong><small>How we protect your money</small></span></a></div>
+            <a class="mega-promo" href="/how-it-works#split"><figure class="photo "><img src="/images/photos/hero-friends-dinner.jpg" alt="Friends at dinner" onerror="this.remove()"></figure><span><b>New: split by item</b><small>Snap the receipt, tap who had what.</small></span></a>
+          </div>
+        </div>
+        <a href="/how-it-works">How it works</a><a href="/card">Card</a><a href="/business">Business</a><a href="/security" class="active">Safety</a><a href="/help">Help</a>
+      </nav>
       <div class="site-header-actions">
-        <a href="/signin">Log in</a>
-        <a href="/signup" class="button button-brand button-small">Sign up free</a>
+        <a href="/signin" class="login-link">Log in</a>
+        <a href="/signup" class="button button-brand button-small">Get DumbPay</a>
       </div>
     </div>
   </header>
-
   <main>
-    <section class="page-hero">
-      <div>
-        <span class="eyebrow"><b>Security</b> How we protect your money</span>
-        <h1>Safe by design,<br><span>easy by default.</span></h1>
-        <p class="hero-lede">Encryption, fraud monitoring and controls you can reach in a tap. Here&apos;s how DumbPay keeps your money and your info safe.</p>
-        <div class="hero-actions"><a href="#tips" class="button button-ink">Read safety tips</a><a href="#report" class="button button-ghost">Report a problem</a></div>
-      </div>
-      <figure class="photo "><img src="/images/photos/security-commute-phone.jpg" alt="A commuter checking his phone on a quiet train" onerror="this.remove()"></figure>
-    </section>
-
-    <section class="section">
-      <div class="section-head"><div class="section-kicker">Built in</div><h2>Protection that never takes a day off.</h2></div>
-      <div class="security-grid">
-        <article class="feature"><div class="icon-tile"><span data-icon="lock"></span></div><h3>Encryption everywhere</h3><p>Your account and card details are encrypted in transit and at rest.</p></article>
-        <article class="feature"><div class="icon-tile"><span data-icon="shield"></span></div><h3>Fraud monitoring</h3><p>Every payment is checked for unusual activity before it goes through.</p></article>
-        <article class="feature"><div class="icon-tile"><span data-icon="bell"></span></div><h3>Instant alerts</h3><p>Know the moment money moves, a new device signs in, or your card is used.</p></article>
-        <article class="feature"><div class="icon-tile"><span data-icon="eye"></span></div><h3>Privacy controls</h3><p>Choose who sees each payment, and keep your friends list to yourself.</p></article>
-        <article class="feature"><div class="icon-tile"><span data-icon="snow"></span></div><h3>Card freeze</h3><p>Pause your card from the app the moment something feels off.</p></article>
-        <article class="feature"><div class="icon-tile"><span data-icon="settings"></span></div><h3>PIN and sign-in checks</h3><p>A PIN or Face ID on every app open, and a code for new devices.</p></article>
+    <section class="hero-blue compact">
+      <div class="hero-blue-inner">
+        <div class="hero-copy"><h1>Safe by design. Easy by default.</h1><p>Encryption, fraud monitoring and controls you can reach in a tap. Here&apos;s how DumbPay keeps your money and your info safe.</p><div class="hero-buttons"><a href="#tips" class="button button-white">Read safety tips</a><a href="#report" class="button button-outline-light">Report a problem</a></div></div>
+        <div class="hero-phones single"><div class="phone phone-front"><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span>‹</span><b>Security</b><span></span></div>
+      <div class="ui-shield"><span data-icon="shield"></span><b>Your account is protected</b><span>5 of 5 protections on</span></div>
+      <div class="ui-toggle-row"><span data-icon="lock"></span><span>App PIN</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="eye"></span><span>Face unlock</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="shield"></span><span>Two-step sign-in</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="bell"></span><span>Payment alerts</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="globe"></span><span>Private payments by default</span><i class="ui-switch off"></i></div>
+      <div class="ui-section-label">Signed in</div>
+      <div class="ui-merchant"><span class="ui-emoji">📱</span><div><b>This phone</b><span>Active now</span></div></div>
+      <div class="ui-merchant"><span class="ui-emoji">💻</span><div><b>Web wallet</b><span>2 hours ago</span></div></div></div></div><div class="bubble bubble-top"><span class="avatar " style="--size:36px;--avatar:#0B6BFF"><span>MC</span><img src="/images/photos/avatar-maya-chen.jpg" alt="" onerror="this.remove()"></span><div><b>New sign-in on the web</b><span>🔒 Was this you? Tap to review</span></div></div></div>
       </div>
     </section>
-
-    <section class="section" style="padding-top:0" id="tips">
-      <div class="section-head"><div class="section-kicker">Stay safe</div><h2>Spot a scam before it costs you.</h2></div>
-      <div class="faq">
-        <details open><summary>Only pay people you know</summary><p>DumbPay is for paying friends and family. If a stranger asks you to pay for something you haven&apos;t seen in person, don&apos;t.</p></details>
-        <details><summary>We will never ask for your PIN or code</summary><p>DumbPay staff will never call, text or email you asking for your password, PIN or sign-in code.</p></details>
-        <details><summary>Check the username before you pay</summary><p>Scammers copy names and photos. Match the username with your friend before you send money.</p></details>
-        <details><summary>Watch out for overpayment tricks</summary><p>If someone &ldquo;accidentally&rdquo; sends you too much and asks for the difference back, contact support instead.</p></details>
-      </div>
+    <section class="trust"><div class="trust-inner">
+      <div class="trust-head"><h2>Your money, protected.</h2><p>Security built into every tap, plus a team that never logs off.</p><a href="/security" class="text-link">How we keep you safe <span data-icon="arrowRight"></span></a></div>
+      <div class="trust-grid"><div class="trust-item"><span class="trust-icon"><span data-icon="lock"></span></span><b>Encrypted, end to end</b><p>Account and card details are encrypted in transit and at rest.</p></div><div class="trust-item"><span class="trust-icon"><span data-icon="shield"></span></span><b>Watched around the clock</b><p>Every payment is screened for fraud before it goes through.</p></div><div class="trust-item"><span class="trust-icon"><span data-icon="eye"></span></span><b>Privacy you control</b><p>Choose who sees each payment. Amounts never show on the public feed.</p></div><div class="trust-item"><span class="trust-icon"><span data-icon="bell"></span></span><b>Alerts in real time</b><p>Know the second money moves or a new device signs in.</p></div></div></div></section>
+    <section class="features">
+      <div class="feature-row ">
+      <div class="feature-copy"><div class="kicker">On the go</div><h2>Protection that never takes a day off.</h2><p>Every payment is checked for unusual activity, and you get an alert the moment money moves or a new device signs in.</p><ul class="check-list"><li><span data-icon="check"></span><span>24/7 fraud monitoring</span></li><li><span data-icon="check"></span><span>PIN and face unlock on every open</span></li><li><span data-icon="check"></span><span>Two-step sign-in for new devices</span></li></ul></div>
+      <div class="feature-visual"><div class="phone-photo "><figure class="photo "><img src="/images/photos/security-commute-phone.jpg" alt="A commuter checking his phone on a train" onerror="this.remove()"></figure><div class="phone "><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span>‹</span><b>Security</b><span></span></div>
+      <div class="ui-shield"><span data-icon="shield"></span><b>Your account is protected</b><span>5 of 5 protections on</span></div>
+      <div class="ui-toggle-row"><span data-icon="lock"></span><span>App PIN</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="eye"></span><span>Face unlock</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="shield"></span><span>Two-step sign-in</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="bell"></span><span>Payment alerts</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="globe"></span><span>Private payments by default</span><i class="ui-switch off"></i></div>
+      <div class="ui-section-label">Signed in</div>
+      <div class="ui-merchant"><span class="ui-emoji">📱</span><div><b>This phone</b><span>Active now</span></div></div>
+      <div class="ui-merchant"><span class="ui-emoji">💻</span><div><b>Web wallet</b><span>2 hours ago</span></div></div></div></div></div></div>
+    </div>
     </section>
-
-    <section class="section" style="padding-top:0" id="report">
-      <div class="report-band">
-        <div><h3>Think something&apos;s wrong?</h3><p>Freeze your card in the app, then tell us what happened. We&apos;re here around the clock.</p></div>
-        <div class="row" style="display:flex;gap:10px"><a href="/wallet/card" class="button button-ink">Freeze my card</a><a href="/help#contact" class="button button-ghost">Contact support</a></div>
-      </div>
+    <section class="section faq-section" id="tips">
+      <div class="section-head"><h2>Spot a scam before it costs you.</h2></div>
+      <div class="faq"><details open><summary>Only pay people you know</summary><p>DumbPay is for friends, family and businesses you trust. If a stranger asks you to pay for something you haven&apos;t seen in person, don&apos;t.</p></details><details><summary>We will never ask for your PIN or code</summary><p>DumbPay staff will never call, text or email you asking for your password, PIN or sign-in code.</p></details><details><summary>Check the username before you pay</summary><p>Scammers copy names and photos. Match the username with your friend before you send money.</p></details><details><summary>Watch out for overpayment tricks</summary><p>If someone &ldquo;accidentally&rdquo; sends you too much and asks for the difference back, contact support instead.</p></details><details><summary>Be careful with prizes and giveaways</summary><p>No one needs a payment to release a prize. Requests like that are scams.</p></details><details><summary>Use private payments for sensitive things</summary><p>Rent, medical bills and anything personal can be kept between the two of you.</p></details></div>
     </section>
-
+    <section class="section" id="report">
+      <div class="report-band"><div><h3>Think something&apos;s wrong?</h3><p>Freeze your card in the app, then tell us what happened. We&apos;re here around the clock.</p></div><div style="display:flex;gap:10px"><a href="/wallet/card" class="button button-ink">Freeze my card</a><a href="/help#contact" class="button button-ghost">Contact support</a></div></div>
+    </section>
   </main>
-
   <footer class="site-footer">
     <div class="site-footer-inner">
       <div class="site-footer-brand">
-        <span class="wordmark" data-wordmark></span>
-        <p>Split the bill, keep the friends. A sample payments app by Antihackers.</p>
+        <a href="/" class="wordmark">dumbpay</a>
+        <p>Split the bill, keep the friends.</p>
+        <div class="store-buttons dark">
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download for</small>iPhone</span></a>
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><circle cx="12" cy="18" r="1"/><path d="M9 5.5h6"/></svg><span><small>Get it for</small>Android</span></a>
+    </div>
       </div>
-      <div><h4>Product</h4><ul><li><a href="/how-it-works">How it works</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li></ul></div>
-      <div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Stories</a></li><li><a href="/help">Business help</a></li></ul></div>
-      <div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Security</a></li><li><a href="/help#fees">Fees</a></li><li><a href="/help#contact">Contact us</a></li></ul></div>
+      <div><h4>DumbPay</h4><ul><li><a href="/how-it-works">About us</a></li><li><a href="/help">Careers</a></li><li><a href="/help">Newsroom</a></li><li><a href="/help">Blog</a></li><li><a href="/help">Accessibility</a></li></ul></div><div><h4>Personal</h4><ul><li><a href="/how-it-works">Send and request</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li><li><a href="/help#fees">Fees</a></li></ul></div><div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Customer stories</a></li><li><a href="/help">Business help</a></li></ul></div><div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Safety</a></li><li><a href="/security#report">Report a scam</a></li><li><a href="/help#contact">Contact us</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/help">User agreement</a></li><li><a href="/help">Privacy notice</a></li><li><a href="/card#fees">Card terms</a></li><li><a href="/help">Licenses</a></li><li><a href="/help">Cookies</a></li></ul></div>
     </div>
     <div class="site-footer-legal">
-      <span>© 2026 DumbPay. A sample app by Antihackers. DumbPay is not a bank.</span>
-      <span>Every person, payment and balance here is made up. No real money moves.</span>
+      <p>DumbPay is a sample product built by Antihackers to demonstrate security scanning. It is not a bank, money transmitter or real payment service. No real money moves, no account is real, and every person, balance, payment and business shown here is made up.</p><p>In this sample, banking services are described as provided by Lakeshore Pine Bank, a fictional bank partner, and the DumbPay Card is described as issued by Lakeshore Pine Bank. Neither exists. DumbPay balances are not deposits and are not insured by any government agency.</p><p>Fees: sending money from your DumbPay balance, linked bank account or debit card is free. Sending with a credit card costs 3% of the payment. Instant transfers to a bank cost 1.75% (minimum $0.25, maximum $25). Businesses pay 1.9% + $0.10 per payment received on the Starter plan. Out-of-network ATM withdrawals with the DumbPay Card cost $2.50. See the Fees page for the full list.</p><p>Payment and transfer times are illustrative. Payments between DumbPay accounts usually arrive in seconds. Instant transfers usually arrive within 30 minutes; standard transfers take 1 to 3 business days. Weekly sending limits apply until you verify your identity.</p><p>Press quotes on this site are from fictional outlets. Customer names and stories are invented for the demo. iPhone and Android are trademarks of their respective owners; this sample is not affiliated with them. DumbPay is not affiliated with any real payment company.</p>
+      <div class="site-footer-bottom"><span>© 2026 DumbPay, a sample by Antihackers. Not a bank. Not licensed. Sample only.</span><span>Lakeshore Pine Bank is fictional · No real money moves</span></div>
     </div>
   </footer>
-
   <script src="/js/common.js"></script>
   <script src="/js/landing.js"></script>
 </body>

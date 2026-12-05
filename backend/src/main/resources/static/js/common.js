@@ -29,8 +29,6 @@ const icons = {
   logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/>',
 };
 
-const wordmarkSvg = `<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0a66ff"/><path d="M15 8.5a7.5 7.5 0 0 0 0 15z" fill="#fff"/><path d="M17.5 8.5a7.5 7.5 0 0 1 0 15z" fill="#fff" opacity=".55"/></svg>`;
-
 const DumbPay = {
   icon(name) {
     return `<span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icons[name] || ""}</svg></span>`;
@@ -41,7 +39,7 @@ const DumbPay = {
       element.outerHTML = DumbPay.icon(element.dataset.icon);
     });
     root.querySelectorAll("[data-wordmark]").forEach((element) => {
-      element.innerHTML = `${wordmarkSvg}<span>dumbpay</span>`;
+      element.textContent = "dumbpay";
     });
   },
 

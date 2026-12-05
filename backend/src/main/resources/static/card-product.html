@@ -10,90 +10,112 @@
 </head>
 <body>
   <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
-
   <header class="site-header">
     <div class="site-header-inner">
-      <a href="/" class="wordmark" data-wordmark aria-label="DumbPay home"></a>
-      <nav class="site-nav"><a href="/how-it-works">How it works</a><a href="/card" class="active">Card</a><a href="/business">Business</a><a href="/security">Security</a><a href="/help">Help</a></nav>
+      <a href="/" class="wordmark" aria-label="DumbPay home">dumbpay</a>
+      <nav class="site-nav">
+        <div class="mega" tabindex="0">
+          <span class="mega-trigger">Product<svg viewBox="0 0 12 12"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <div class="mega-panel">
+            <div class="mega-grid"><a class="mega-item" href="/how-it-works"><span class="mega-icon"><span data-icon="send"></span></span><span><strong>Send to friends</strong><small>Pay and request in a tap</small></span></a><a class="mega-item" href="/how-it-works#split"><span class="mega-icon"><span data-icon="split"></span></span><span><strong>Split a bill</strong><small>Everyone pays their share</small></span></a><a class="mega-item" href="/business#pay"><span class="mega-icon"><span data-icon="cart"></span></span><span><strong>Pay businesses</strong><small>Shops, trucks and makers</small></span></a><a class="mega-item" href="/card"><span class="mega-icon"><span data-icon="card"></span></span><span><strong>DumbPay Card</strong><small>Spend your balance anywhere</small></span></a><a class="mega-item" href="/business"><span class="mega-icon"><span data-icon="bank"></span></span><span><strong>DumbPay for Business</strong><small>Get paid by your regulars</small></span></a><a class="mega-item" href="/security"><span class="mega-icon"><span data-icon="shield"></span></span><span><strong>Safety and security</strong><small>How we protect your money</small></span></a></div>
+            <a class="mega-promo" href="/how-it-works#split"><figure class="photo "><img src="/images/photos/hero-friends-dinner.jpg" alt="Friends at dinner" onerror="this.remove()"></figure><span><b>New: split by item</b><small>Snap the receipt, tap who had what.</small></span></a>
+          </div>
+        </div>
+        <a href="/how-it-works">How it works</a><a href="/card" class="active">Card</a><a href="/business">Business</a><a href="/security">Safety</a><a href="/help">Help</a>
+      </nav>
       <div class="site-header-actions">
-        <a href="/signin">Log in</a>
-        <a href="/signup" class="button button-brand button-small">Sign up free</a>
+        <a href="/signin" class="login-link">Log in</a>
+        <a href="/signup" class="button button-brand button-small">Get DumbPay</a>
       </div>
     </div>
   </header>
-
   <main>
-    <section class="page-hero page-hero-center">
-      <span class="eyebrow"><b>Card</b> Free, metal-weight, contactless</span>
-      <h1>Your balance,<br><span>in your pocket.</span></h1>
-      <p class="hero-lede">The DumbPay Card spends straight from your balance. No credit check, no monthly fee, and every purchase shows up the second it happens.</p>
-      <div class="hero-actions"><a href="/signup" class="button button-ink">Get the card</a><a href="#fees" class="button button-ghost">See card fees</a></div>
+    <section class="hero-blue compact">
+      <div class="hero-blue-inner">
+        <div class="hero-copy"><h1>The card for your DumbPay balance.</h1><p>No monthly fee, no credit check, and every purchase shows up the second it happens. Freeze it from the app any time.</p><div class="hero-buttons"><a href="/signup" class="button button-white">Get the card</a><a href="#fees" class="button button-outline-light">See card fees</a></div></div>
+        <div class="hero-phones single"><div class="phone phone-front"><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span></span><b>DumbPay Card</b><span><span data-icon="settings"></span></span></div>
+      <div class="ui-card"><span class="ui-card-mark">dumbpay</span><span class="ui-card-chip"></span><span class="ui-card-number">•••• 4821</span><span class="ui-card-name">MAYA CHEN</span></div>
+      <div class="ui-card-balance"><span>Available</span><b>$1,284.50</b></div>
+      <div class="ui-toggle-row"><span><span data-icon="snow"></span>Freeze card</span><i class="ui-switch"></i></div>
+      <div class="ui-section-label">Recent</div>
+      <div class="ui-merchant"><span class="ui-emoji">🛒</span><div><b>Corner Market</b><span>Groceries</span></div><b>−$23.18</b></div><div class="ui-merchant"><span class="ui-emoji">☕</span><div><b>Bluebird Coffee</b><span>Food and drink</span></div><b>−$5.40</b></div><div class="ui-merchant"><span class="ui-emoji">🚆</span><div><b>Northside Transit</b><span>Transport</span></div><b>−$2.75</b></div><div class="ui-merchant"><span class="ui-emoji">🎬</span><div><b>Lumen Cinema</b><span>Entertainment</span></div><b>−$16.50</b></div><div class="ui-tabbar"><span class="ui-tab "><span data-icon="home"></span>Home</span><span class="ui-tab active"><span data-icon="card"></span>Card</span><span class="ui-pay-fab">$ Pay / Request</span><span class="ui-tab "><span data-icon="activity"></span>Activity</span><span class="ui-tab "><span data-icon="friends"></span>Me</span></div></div></div><div class="bubble bubble-top"><span class="avatar " style="--size:36px;--avatar:#0B6BFF"><span>MC</span><img src="/images/photos/avatar-maya-chen.jpg" alt="" onerror="this.remove()"></span><div><b>Card used at Corner Market</b><span>🛒 $23.18 · Groceries</span></div></div></div>
+      </div>
     </section>
     <section class="wide-photo"><figure class="photo photo-dark"><img src="/images/photos/card-physical-closeup.jpg" alt="A matte black payment card on dark stone" onerror="this.remove()"></figure></section>
-
     <section class="section">
       <div class="tile-grid">
-        <article class="tile"><div class="icon-tile"><span data-icon="bolt"></span></div><h4>Instant alerts</h4><p>A notification for every tap, swipe and online order, before the receipt prints.</p></article>
-        <article class="tile"><div class="icon-tile"><span data-icon="snow"></span></div><h4>Freeze in a tap</h4><p>Lost it in the couch? Freeze the card from the app, unfreeze when it turns up.</p></article>
+        <article class="tile"><div class="icon-tile"><span data-icon="bolt"></span></div><h4>Instant alerts</h4><p>A notification for every tap, swipe and online order.</p></article>
+        <article class="tile"><div class="icon-tile"><span data-icon="snow"></span></div><h4>Freeze in a tap</h4><p>Lost it in the couch? Freeze it, then unfreeze when it turns up.</p></article>
         <article class="tile"><div class="icon-tile"><span data-icon="wifi"></span></div><h4>Tap to pay</h4><p>Contactless at millions of stores, and ready for your phone&apos;s wallet.</p></article>
-        <article class="tile"><div class="icon-tile"><span data-icon="split"></span></div><h4>Split any purchase</h4><p>Turn a card purchase into a split from the receipt, right in the app.</p></article>
+        <article class="tile"><div class="icon-tile"><span data-icon="split"></span></div><h4>Split any purchase</h4><p>Turn a card purchase into a split right from the receipt.</p></article>
       </div>
     </section>
-
-    <section class="section" style="padding-top:0">
-      <div class="row-feature">
-        <figure class="photo "><img src="/images/photos/lifestyle-card-market.jpg" alt="A shopper paying at a market stall" onerror="this.remove()"></figure>
-        <div>
-          <div class="section-kicker">Everyday spending</div>
-          <h3>Spend it like cash. Track it like a pro.</h3>
-          <p>Groceries, coffee, the train home. Every purchase is sorted into a category, so you can see where the month went.</p>
-          <ul class="check-list"><li><span data-icon="check"></span><span>Spending by category, every month</span></li><li><span data-icon="check"></span><span>Cash back offers at local shops</span></li><li><span data-icon="check"></span><span>Round up purchases into savings</span></li></ul>
-        </div>
-      </div>
-      <div class="row-feature flip">
-        <figure class="photo "><img src="/images/photos/card-lifestyle-commute.jpg" alt="A customer tapping a card at a café counter" onerror="this.remove()"></figure>
-        <div>
-          <div class="section-kicker">Control</div>
-          <h3>Your card, your rules.</h3>
-          <p>Set spending limits, turn off online purchases, or get a new number in seconds. All from the app.</p>
-          <ul class="check-list"><li><span data-icon="check"></span><span>Custom daily limits</span></li><li><span data-icon="check"></span><span>Online purchases on or off</span></li><li><span data-icon="check"></span><span>Replace your card number instantly</span></li></ul>
-        </div>
-      </div>
+    <section class="features">
+      <div class="feature-row ">
+      <div class="feature-copy"><div class="kicker">Everyday spending</div><h2>Spend it like cash. Track it like a pro.</h2><p>Groceries, coffee, the train home. Every purchase is sorted into a category, so you can see where the month went.</p><ul class="check-list"><li><span data-icon="check"></span><span>Spending by category</span></li><li><span data-icon="check"></span><span>Cash back offers at local shops</span></li><li><span data-icon="check"></span><span>Round up purchases into savings</span></li></ul></div>
+      <div class="feature-visual"><div class="phone-photo "><figure class="photo "><img src="/images/photos/lifestyle-card-market.jpg" alt="A shopper paying at a market stall" onerror="this.remove()"></figure><div class="phone "><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span></span><b>DumbPay Card</b><span><span data-icon="settings"></span></span></div>
+      <div class="ui-card"><span class="ui-card-mark">dumbpay</span><span class="ui-card-chip"></span><span class="ui-card-number">•••• 4821</span><span class="ui-card-name">MAYA CHEN</span></div>
+      <div class="ui-card-balance"><span>Available</span><b>$1,284.50</b></div>
+      <div class="ui-toggle-row"><span><span data-icon="snow"></span>Freeze card</span><i class="ui-switch"></i></div>
+      <div class="ui-section-label">Recent</div>
+      <div class="ui-merchant"><span class="ui-emoji">🛒</span><div><b>Corner Market</b><span>Groceries</span></div><b>−$23.18</b></div><div class="ui-merchant"><span class="ui-emoji">☕</span><div><b>Bluebird Coffee</b><span>Food and drink</span></div><b>−$5.40</b></div><div class="ui-merchant"><span class="ui-emoji">🚆</span><div><b>Northside Transit</b><span>Transport</span></div><b>−$2.75</b></div><div class="ui-merchant"><span class="ui-emoji">🎬</span><div><b>Lumen Cinema</b><span>Entertainment</span></div><b>−$16.50</b></div><div class="ui-tabbar"><span class="ui-tab "><span data-icon="home"></span>Home</span><span class="ui-tab active"><span data-icon="card"></span>Card</span><span class="ui-pay-fab">$ Pay / Request</span><span class="ui-tab "><span data-icon="activity"></span>Activity</span><span class="ui-tab "><span data-icon="friends"></span>Me</span></div></div></div></div></div>
+    </div>
+      <div class="feature-row flip">
+      <div class="feature-copy"><div class="kicker">Control</div><h2>Your card, your rules.</h2><p>Set spending limits, turn off online purchases, or get a new number in seconds, all from the app.</p><ul class="check-list"><li><span data-icon="check"></span><span>Custom daily limits</span></li><li><span data-icon="check"></span><span>Online purchases on or off</span></li><li><span data-icon="check"></span><span>Replace your card number instantly</span></li></ul></div>
+      <div class="feature-visual"><div class="phone-photo "><figure class="photo "><img src="/images/photos/card-lifestyle-commute.jpg" alt="A customer tapping a card at a café" onerror="this.remove()"></figure><div class="phone "><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span>‹</span><b>Security</b><span></span></div>
+      <div class="ui-shield"><span data-icon="shield"></span><b>Your account is protected</b><span>5 of 5 protections on</span></div>
+      <div class="ui-toggle-row"><span data-icon="lock"></span><span>App PIN</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="eye"></span><span>Face unlock</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="shield"></span><span>Two-step sign-in</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="bell"></span><span>Payment alerts</span><i class="ui-switch "></i></div><div class="ui-toggle-row"><span data-icon="globe"></span><span>Private payments by default</span><i class="ui-switch off"></i></div>
+      <div class="ui-section-label">Signed in</div>
+      <div class="ui-merchant"><span class="ui-emoji">📱</span><div><b>This phone</b><span>Active now</span></div></div>
+      <div class="ui-merchant"><span class="ui-emoji">💻</span><div><b>Web wallet</b><span>2 hours ago</span></div></div></div></div></div></div>
+    </div>
     </section>
-
-    <section class="section" style="padding-top:0" id="fees">
-      <div class="section-head"><div class="section-kicker">Card fees</div><h2>Simple, and mostly zero.</h2></div>
-      <table class="fee-table">
-        <thead><tr><th>What</th><th>Fee</th></tr></thead>
-        <tbody>
-          <tr><td>Monthly fee</td><td>$0</td></tr>
-          <tr><td>Purchases in stores and online</td><td>$0</td></tr>
-          <tr><td>In-network ATM withdrawals</td><td>$0</td></tr>
-          <tr><td>Out-of-network ATM withdrawals</td><td>$2.50</td></tr>
-          <tr><td>Foreign transactions</td><td>$0</td></tr>
-          <tr><td>Replacement card</td><td>$0</td></tr>
-        </tbody>
-      </table>
+    <section class="section" id="fees">
+      <div class="section-head"><h2>Card fees. Mostly zero.</h2></div>
+      <table class="fee-table"><thead><tr><th>What</th><th>Fee</th></tr></thead><tbody>
+        <tr><td>Monthly fee</td><td>$0</td></tr><tr><td>Purchases in stores and online</td><td>$0</td></tr><tr><td>In-network ATM withdrawals</td><td>$0</td></tr>
+        <tr><td>Out-of-network ATM withdrawals</td><td>$2.50</td></tr><tr><td>Foreign transactions</td><td>$0</td></tr><tr><td>Replacement card</td><td>$0</td></tr>
+      </tbody></table>
     </section>
-
+    <section class="cta-blue"><div class="cta-blue-inner">
+      <div><h2>Get the DumbPay Card.</h2><p>Order it free in the app. It arrives in 5 to 7 business days.</p><div class="store-buttons light">
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download for</small>iPhone</span></a>
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><circle cx="12" cy="18" r="1"/><path d="M9 5.5h6"/></svg><span><small>Get it for</small>Android</span></a>
+    </div><a href="/demo" class="text-link light">Or open the web wallet <span data-icon="arrowRight"></span></a></div>
+      <div class="cta-phone"><div class="phone phone-tilt"><div class="phone-screen"><div class="phone-island"></div>
+      <div class="phone-status"><span>9:41</span><span class="phone-status-icons"><i></i><i></i><b></b></span></div>
+      <div class="ui-header"><span>✕</span><b>Pay &amp; Request</b><span></span></div>
+      <div class="ui-recipient"><span class="avatar " style="--size:36px;--avatar:#7C3AED"><span>PP</span><img src="/images/photos/avatar-priya-patel.jpg" alt="" onerror="this.remove()"></span><div><b>Priya Patel</b><span>@priya-patel</span></div></div>
+      <div class="ui-amount"><sup>$</sup>45</div>
+      <div class="ui-note-field">🎟️ Concert tickets</div>
+      <div class="ui-privacy"><span data-icon="friends"></span>Friends</div>
+      <div class="ui-keypad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>.</span><span>0</span><span>⌫</span></div>
+      <div class="ui-pay-buttons"><span class="ui-button-outline">Request</span><span class="ui-button">Pay</span></div></div></div></div>
+    </div></section>
   </main>
-
   <footer class="site-footer">
     <div class="site-footer-inner">
       <div class="site-footer-brand">
-        <span class="wordmark" data-wordmark></span>
-        <p>Split the bill, keep the friends. A sample payments app by Antihackers.</p>
+        <a href="/" class="wordmark">dumbpay</a>
+        <p>Split the bill, keep the friends.</p>
+        <div class="store-buttons dark">
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download for</small>iPhone</span></a>
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><circle cx="12" cy="18" r="1"/><path d="M9 5.5h6"/></svg><span><small>Get it for</small>Android</span></a>
+    </div>
       </div>
-      <div><h4>Product</h4><ul><li><a href="/how-it-works">How it works</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li></ul></div>
-      <div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Stories</a></li><li><a href="/help">Business help</a></li></ul></div>
-      <div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Security</a></li><li><a href="/help#fees">Fees</a></li><li><a href="/help#contact">Contact us</a></li></ul></div>
+      <div><h4>DumbPay</h4><ul><li><a href="/how-it-works">About us</a></li><li><a href="/help">Careers</a></li><li><a href="/help">Newsroom</a></li><li><a href="/help">Blog</a></li><li><a href="/help">Accessibility</a></li></ul></div><div><h4>Personal</h4><ul><li><a href="/how-it-works">Send and request</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li><li><a href="/help#fees">Fees</a></li></ul></div><div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Customer stories</a></li><li><a href="/help">Business help</a></li></ul></div><div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Safety</a></li><li><a href="/security#report">Report a scam</a></li><li><a href="/help#contact">Contact us</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/help">User agreement</a></li><li><a href="/help">Privacy notice</a></li><li><a href="/card#fees">Card terms</a></li><li><a href="/help">Licenses</a></li><li><a href="/help">Cookies</a></li></ul></div>
     </div>
     <div class="site-footer-legal">
-      <span>© 2026 DumbPay. A sample app by Antihackers. DumbPay is not a bank.</span>
-      <span>Every person, payment and balance here is made up. No real money moves.</span>
+      <p>DumbPay is a sample product built by Antihackers to demonstrate security scanning. It is not a bank, money transmitter or real payment service. No real money moves, no account is real, and every person, balance, payment and business shown here is made up.</p><p>In this sample, banking services are described as provided by Lakeshore Pine Bank, a fictional bank partner, and the DumbPay Card is described as issued by Lakeshore Pine Bank. Neither exists. DumbPay balances are not deposits and are not insured by any government agency.</p><p>Fees: sending money from your DumbPay balance, linked bank account or debit card is free. Sending with a credit card costs 3% of the payment. Instant transfers to a bank cost 1.75% (minimum $0.25, maximum $25). Businesses pay 1.9% + $0.10 per payment received on the Starter plan. Out-of-network ATM withdrawals with the DumbPay Card cost $2.50. See the Fees page for the full list.</p><p>Payment and transfer times are illustrative. Payments between DumbPay accounts usually arrive in seconds. Instant transfers usually arrive within 30 minutes; standard transfers take 1 to 3 business days. Weekly sending limits apply until you verify your identity.</p><p>Press quotes on this site are from fictional outlets. Customer names and stories are invented for the demo. iPhone and Android are trademarks of their respective owners; this sample is not affiliated with them. DumbPay is not affiliated with any real payment company.</p>
+      <div class="site-footer-bottom"><span>© 2026 DumbPay, a sample by Antihackers. Not a bank. Not licensed. Sample only.</span><span>Lakeshore Pine Bank is fictional · No real money moves</span></div>
     </div>
   </footer>
-
   <script src="/js/common.js"></script>
   <script src="/js/landing.js"></script>
 </body>

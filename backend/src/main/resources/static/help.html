@@ -10,28 +10,33 @@
 </head>
 <body>
   <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
-
   <header class="site-header">
     <div class="site-header-inner">
-      <a href="/" class="wordmark" data-wordmark aria-label="DumbPay home"></a>
-      <nav class="site-nav"><a href="/how-it-works">How it works</a><a href="/card">Card</a><a href="/business">Business</a><a href="/security">Security</a><a href="/help" class="active">Help</a></nav>
+      <a href="/" class="wordmark" aria-label="DumbPay home">dumbpay</a>
+      <nav class="site-nav">
+        <div class="mega" tabindex="0">
+          <span class="mega-trigger">Product<svg viewBox="0 0 12 12"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+          <div class="mega-panel">
+            <div class="mega-grid"><a class="mega-item" href="/how-it-works"><span class="mega-icon"><span data-icon="send"></span></span><span><strong>Send to friends</strong><small>Pay and request in a tap</small></span></a><a class="mega-item" href="/how-it-works#split"><span class="mega-icon"><span data-icon="split"></span></span><span><strong>Split a bill</strong><small>Everyone pays their share</small></span></a><a class="mega-item" href="/business#pay"><span class="mega-icon"><span data-icon="cart"></span></span><span><strong>Pay businesses</strong><small>Shops, trucks and makers</small></span></a><a class="mega-item" href="/card"><span class="mega-icon"><span data-icon="card"></span></span><span><strong>DumbPay Card</strong><small>Spend your balance anywhere</small></span></a><a class="mega-item" href="/business"><span class="mega-icon"><span data-icon="bank"></span></span><span><strong>DumbPay for Business</strong><small>Get paid by your regulars</small></span></a><a class="mega-item" href="/security"><span class="mega-icon"><span data-icon="shield"></span></span><span><strong>Safety and security</strong><small>How we protect your money</small></span></a></div>
+            <a class="mega-promo" href="/how-it-works#split"><figure class="photo "><img src="/images/photos/hero-friends-dinner.jpg" alt="Friends at dinner" onerror="this.remove()"></figure><span><b>New: split by item</b><small>Snap the receipt, tap who had what.</small></span></a>
+          </div>
+        </div>
+        <a href="/how-it-works">How it works</a><a href="/card">Card</a><a href="/business">Business</a><a href="/security">Safety</a><a href="/help" class="active">Help</a>
+      </nav>
       <div class="site-header-actions">
-        <a href="/signin">Log in</a>
-        <a href="/signup" class="button button-brand button-small">Sign up free</a>
+        <a href="/signin" class="login-link">Log in</a>
+        <a href="/signup" class="button button-brand button-small">Get DumbPay</a>
       </div>
     </div>
   </header>
-
   <main>
-    <section class="help-hero">
-      <div class="page-hero page-hero-center" style="padding-bottom:72px">
-        <h1 style="font-size:56px">How can we help?</h1>
-        <p class="hero-lede">Answers about payments, splitting, the card and your account.</p>
+    <section class="hero-blue help">
+      <div class="help-inner">
+        <h1>Hi. How can we help?</h1>
         <label class="help-search"><span data-icon="search"></span><input id="help-search" placeholder="Search for answers, like &ldquo;refund&rdquo; or &ldquo;limits&rdquo;"></label>
       </div>
     </section>
-
-    <section class="section" style="padding-top:48px">
+    <section class="section">
       <div class="tile-grid">
         <article class="tile"><div class="icon-tile"><span data-icon="send"></span></div><h4>Sending and requesting</h4><p>Payments, notes and privacy.</p><ul><li>Send a payment</li><li>Request money</li><li>Payment limits</li></ul></article>
         <article class="tile"><div class="icon-tile"><span data-icon="split"></span></div><h4>Splitting bills</h4><p>Even splits, items and reminders.</p><ul><li>Start a split</li><li>Split by item</li><li>Remind a friend</li></ul></article>
@@ -39,68 +44,44 @@
         <article class="tile"><div class="icon-tile"><span data-icon="settings"></span></div><h4>Account and security</h4><p>Sign-in, identity and settings.</p><ul><li>Reset your password</li><li>Change your PIN</li><li>Close your account</li></ul></article>
       </div>
     </section>
-
-    <section class="section" style="padding-top:0">
-      <div class="section-head"><div class="section-kicker">Popular</div><h2>Most-read answers.</h2></div>
+    <section class="section">
+      <div class="section-head"><h2>Most-read answers.</h2></div>
       <div class="article-list" id="article-list">
-        <a href="#">I sent money to the wrong person<span data-icon="arrowRight"></span></a>
-        <a href="#">How long do bank transfers take?<span data-icon="arrowRight"></span></a>
-        <a href="#">Why was my payment declined?<span data-icon="arrowRight"></span></a>
-        <a href="#">How do I split a bill by item?<span data-icon="arrowRight"></span></a>
-        <a href="#">Raising your weekly sending limit<span data-icon="arrowRight"></span></a>
-        <a href="#">Ordering a replacement card<span data-icon="arrowRight"></span></a>
-        <a href="#">Who can see my payments?<span data-icon="arrowRight"></span></a>
-        <a href="#">Downloading monthly statements<span data-icon="arrowRight"></span></a>
-        <a href="#">Setting up a business profile<span data-icon="arrowRight"></span></a>
-        <a href="#">Recognizing payment scams<span data-icon="arrowRight"></span></a>
+        <a href="#">I sent money to the wrong person<span data-icon="arrowRight"></span></a><a href="#">How long do bank transfers take?<span data-icon="arrowRight"></span></a><a href="#">Why was my payment declined?<span data-icon="arrowRight"></span></a><a href="#">How do I split a bill by item?<span data-icon="arrowRight"></span></a><a href="#">Raising your weekly sending limit<span data-icon="arrowRight"></span></a><a href="#">Ordering a replacement card<span data-icon="arrowRight"></span></a><a href="#">Who can see my payments?<span data-icon="arrowRight"></span></a><a href="#">Downloading monthly statements<span data-icon="arrowRight"></span></a><a href="#">Setting up a business profile<span data-icon="arrowRight"></span></a><a href="#">Recognizing payment scams<span data-icon="arrowRight"></span></a>
       </div>
     </section>
-
-    <section class="section" style="padding-top:0" id="fees">
-      <div class="section-head"><div class="section-kicker">Fees</div><h2>What DumbPay costs.</h2></div>
-      <table class="fee-table">
-        <thead><tr><th>What</th><th>Fee</th></tr></thead>
-        <tbody>
-          <tr><td>Send from your balance, bank or debit card</td><td>Free</td></tr>
-          <tr><td>Send with a credit card</td><td>3%</td></tr>
-          <tr><td>Standard transfer to your bank (1 to 3 business days)</td><td>Free</td></tr>
-          <tr><td>Instant transfer to your bank</td><td>1.75% (min 25¢)</td></tr>
-          <tr><td>Receiving money from friends</td><td>Free</td></tr>
-          <tr><td>Business payments received</td><td>From 1.6% + 10¢</td></tr>
-        </tbody>
-      </table>
+    <section class="section" id="fees">
+      <div class="section-head"><h2>What DumbPay costs.</h2></div>
+      <table class="fee-table"><thead><tr><th>What</th><th>Fee</th></tr></thead><tbody>
+        <tr><td>Send from your balance, bank or debit card</td><td>Free</td></tr><tr><td>Send with a credit card</td><td>3%</td></tr>
+        <tr><td>Standard transfer to your bank (1 to 3 business days)</td><td>Free</td></tr><tr><td>Instant transfer to your bank</td><td>1.75% (min 25¢, max $25)</td></tr>
+        <tr><td>Receiving money from friends</td><td>Free</td></tr><tr><td>Business payments received</td><td>From 1.6% + 10¢</td></tr>
+      </tbody></table>
     </section>
-
-    <section class="section" style="padding-top:0" id="contact">
+    <section class="section" id="contact">
       <div class="contact-band">
         <figure class="photo "><img src="/images/photos/help-support-agent.jpg" alt="A support specialist with a headset smiling" onerror="this.remove()"></figure>
-        <div class="contact-copy">
-          <div class="section-kicker">Contact us</div>
-          <h2>Real people, around the clock.</h2>
-          <p>Chat with us in the app or on the web any time. Most questions are answered in under five minutes.</p>
-          <div class="row"><a href="/wallet" class="button button-ink">Start a chat</a><a href="/security#report" class="button button-ghost">Report fraud</a></div>
-        </div>
+        <div class="contact-copy"><h2>Real people, around the clock.</h2><p>Chat with us in the app or on the web any time. Most questions are answered in under five minutes.</p><div class="row"><a href="/wallet" class="button button-brand">Start a chat</a><a href="/security#report" class="button button-ghost">Report fraud</a></div></div>
       </div>
     </section>
-
   </main>
-
   <footer class="site-footer">
     <div class="site-footer-inner">
       <div class="site-footer-brand">
-        <span class="wordmark" data-wordmark></span>
-        <p>Split the bill, keep the friends. A sample payments app by Antihackers.</p>
+        <a href="/" class="wordmark">dumbpay</a>
+        <p>Split the bill, keep the friends.</p>
+        <div class="store-buttons dark">
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span><small>Download for</small>iPhone</span></a>
+      <a class="store-button" href="/signup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><circle cx="12" cy="18" r="1"/><path d="M9 5.5h6"/></svg><span><small>Get it for</small>Android</span></a>
+    </div>
       </div>
-      <div><h4>Product</h4><ul><li><a href="/how-it-works">How it works</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li></ul></div>
-      <div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Stories</a></li><li><a href="/help">Business help</a></li></ul></div>
-      <div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Security</a></li><li><a href="/help#fees">Fees</a></li><li><a href="/help#contact">Contact us</a></li></ul></div>
+      <div><h4>DumbPay</h4><ul><li><a href="/how-it-works">About us</a></li><li><a href="/help">Careers</a></li><li><a href="/help">Newsroom</a></li><li><a href="/help">Blog</a></li><li><a href="/help">Accessibility</a></li></ul></div><div><h4>Personal</h4><ul><li><a href="/how-it-works">Send and request</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li><li><a href="/help#fees">Fees</a></li></ul></div><div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Customer stories</a></li><li><a href="/help">Business help</a></li></ul></div><div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Safety</a></li><li><a href="/security#report">Report a scam</a></li><li><a href="/help#contact">Contact us</a></li></ul></div><div><h4>Legal</h4><ul><li><a href="/help">User agreement</a></li><li><a href="/help">Privacy notice</a></li><li><a href="/card#fees">Card terms</a></li><li><a href="/help">Licenses</a></li><li><a href="/help">Cookies</a></li></ul></div>
     </div>
     <div class="site-footer-legal">
-      <span>© 2026 DumbPay. A sample app by Antihackers. DumbPay is not a bank.</span>
-      <span>Every person, payment and balance here is made up. No real money moves.</span>
+      <p>DumbPay is a sample product built by Antihackers to demonstrate security scanning. It is not a bank, money transmitter or real payment service. No real money moves, no account is real, and every person, balance, payment and business shown here is made up.</p><p>In this sample, banking services are described as provided by Lakeshore Pine Bank, a fictional bank partner, and the DumbPay Card is described as issued by Lakeshore Pine Bank. Neither exists. DumbPay balances are not deposits and are not insured by any government agency.</p><p>Fees: sending money from your DumbPay balance, linked bank account or debit card is free. Sending with a credit card costs 3% of the payment. Instant transfers to a bank cost 1.75% (minimum $0.25, maximum $25). Businesses pay 1.9% + $0.10 per payment received on the Starter plan. Out-of-network ATM withdrawals with the DumbPay Card cost $2.50. See the Fees page for the full list.</p><p>Payment and transfer times are illustrative. Payments between DumbPay accounts usually arrive in seconds. Instant transfers usually arrive within 30 minutes; standard transfers take 1 to 3 business days. Weekly sending limits apply until you verify your identity.</p><p>Press quotes on this site are from fictional outlets. Customer names and stories are invented for the demo. iPhone and Android are trademarks of their respective owners; this sample is not affiliated with them. DumbPay is not affiliated with any real payment company.</p>
+      <div class="site-footer-bottom"><span>© 2026 DumbPay, a sample by Antihackers. Not a bank. Not licensed. Sample only.</span><span>Lakeshore Pine Bank is fictional · No real money moves</span></div>
     </div>
   </footer>
-
   <script src="/js/common.js"></script>
   <script src="/js/landing.js"></script>
 </body>

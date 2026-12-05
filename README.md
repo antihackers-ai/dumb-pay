@@ -16,6 +16,10 @@ Repo tagline: "Money moves, checks don't."
 | `android/` | Kotlin + Jetpack Compose Android app that talks to the same API. |
 | `image-spec.json`, `IMAGE_PROMPTS.md` | Prompts for every generated photo on the site. |
 
+## Look and feel
+
+DumbPay is styled as a social payments app in the Venmo mold: one saturated sky blue (`#008cff`), a bold lowercase wordmark, full-width blue heroes, and phone mockups of the app (feed, pay and request, split, card, business QR, security) built in HTML and CSS. The marketing site carries the chrome of a real fintech: a product mega-menu, drawn "Download for iPhone / Get it for Android" buttons, a social feed strip with emoji notes, a trust band, press quotes from fictional outlets, a long FAQ and a legal footer naming a fictional bank partner (Lakeshore Pine Bank). It never uses another company's name, logo, images or copy. Photos are generated (see `IMAGE_PROMPTS.md`) and play a supporting role behind the phones.
+
 ## Run it
 
 Backend and website (needs a JDK 17):
