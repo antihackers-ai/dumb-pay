@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment | DumbPay</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/dumbpay.css">
+</head>
+<body class="app">
+  <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
+  <header class="app-header">
+    <div class="app-header-inner">
+      <a href="/wallet" class="wordmark" data-wordmark aria-label="DumbPay home"></a>
+      <label class="app-search"><span data-icon="search"></span><input placeholder="Search people, notes and payments" aria-label="Search"></label>
+      <div class="app-header-actions">
+        <a href="/wallet/pay" class="button button-brand button-small"><span data-icon="send"></span>Pay or request</a>
+        <a href="/wallet/notifications" class="icon-button" aria-label="Notifications"><span data-icon="bell"></span><span class="badge" data-notification-count hidden></span></a>
+        <span data-me-avatar data-size="42"></span>
+      </div>
+    </div>
+  </header>
+  <div class="pay-layout">
+    <aside class="side">
+      <section class="panel balance-card">
+        <div class="profile-row"><span data-me-avatar data-size="48"></span><div><strong data-me-name>&nbsp;</strong><span data-me-handle>&nbsp;</span></div></div>
+        <div class="balance-label">DumbPay balance</div>
+        <div class="balance-amount" data-balance>&nbsp;</div>
+        <div class="balance-actions">
+          <a href="/wallet/pay" class="button button-ink">Pay</a>
+          <a href="/wallet/pay?mode=request" class="button button-ghost">Request</a>
+        </div>
+        <div class="bank-row"><span class="bank-icon"><span data-icon="bank"></span></span><div><strong>Transfer to bank</strong><span data-bank>&nbsp;</span></div></div>
+      </section>
+      <nav class="panel side-nav">
+        <a href="/wallet" data-page="home"><span data-icon="home"></span>Home</a>
+        <a href="/wallet/activity" data-page="activity"><span data-icon="activity"></span>Activity</a>
+        <a href="/wallet/pay" data-page="pay"><span data-icon="send"></span>Pay or request<span class="count" data-request-count hidden></span></a>
+        <a href="/wallet/split" data-page="split"><span data-icon="split"></span>Split a bill</a>
+        <a href="/wallet/friends" data-page="friends"><span data-icon="friends"></span>Friends</a>
+        <a href="/wallet/card" data-page="card"><span data-icon="card"></span>DumbPay Card</a>
+        <a href="/wallet/statements" data-page="statements"><span data-icon="bank"></span>Statements</a>
+        <a href="/wallet/settings" data-page="settings"><span data-icon="settings"></span>Settings</a>
+        <a href="#" data-sign-out><span data-icon="logout"></span>Sign out</a>
+      </nav>
+    </aside>
+    <main class="wallet-main-wide">
+      <a href="/wallet/activity" class="back-link"><span data-icon="arrowRight" style="transform:rotate(180deg)"></span>All activity</a>
+      <section class="panel detail" id="detail"></section>
+    </main>
+  </div>
+  <script src="/js/common.js"></script>
+  <script src="/js/activity-detail.js"></script>
+</body>
+</html>

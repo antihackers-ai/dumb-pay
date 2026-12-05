@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DumbPay | Split the bill, keep the friends.</title>
+  <meta name="description" content="A sample peer-to-peer payments app by Antihackers, with security mistakes left in on purpose.">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/dumbpay.css">
+</head>
+<body>
+  <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/" class="wordmark" data-wordmark aria-label="DumbPay home"></a>
+      <nav class="site-nav"><a href="/how-it-works">How it works</a><a href="/card">Card</a><a href="/business">Business</a><a href="/security">Security</a><a href="/help">Help</a></nav>
+      <div class="site-header-actions">
+        <a href="/signin">Log in</a>
+        <a href="/signup" class="button button-brand button-small">Sign up free</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow"><b>New</b> Split by item, right from the receipt</span>
+        <h1>Split the bill,<br><span>keep the friends.</span></h1>
+        <p class="hero-lede">Pay back dinner before the check lands. Request rent without the awkward text. DumbPay keeps every shared tab simple, fast and friendly.</p>
+        <div class="hero-actions">
+          <a href="/signup" class="button button-ink">Get started free</a>
+          <a href="/signin" class="button button-ghost">Sign in to your wallet</a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack" data-people="jordan-reyes,priya-patel,sam-okafor,lena-fischer"></div>
+          <span>Friends settle up on DumbPay every few seconds.</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure class="photo">
+          <img src="/images/photos/hero-friends-dinner.jpg" alt="Friends laughing at dinner while one checks her phone" onerror="this.remove()">
+        </figure>
+        <div class="float-card float-payment">
+          <span data-person="jordan-reyes" data-size="44"></span>
+          <div>
+            <strong>Jordan paid you</strong>
+            <span>Tacos and a very long walk home</span>
+          </div>
+          <span class="amount numeric">+$31.50</span>
+        </div>
+        <div class="float-card float-split">
+          <div class="float-split-head"><strong>Birthday dinner</strong><span class="numeric">$195.00</span></div>
+          <p>Split 4 ways · $48.75 each</p>
+          <div class="progress"><i style="width:75%"></i></div>
+          <div class="float-split-people">
+            <div class="avatar-stack" data-people="maya-chen,sam-okafor,priya-patel,zoe-alvarez" data-size="28"></div>
+            <span>3 of 4 paid</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pay">
+      <div class="section-head">
+        <div class="section-kicker">Pay and request</div>
+        <h2>Money between friends, without the math.</h2>
+        <p>Send to anyone by name or username. Request what you&apos;re owed. Everything lands in your DumbPay balance in seconds.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="icon-tile"><span data-icon="bolt"></span></div>
+          <h3>Instant to friends</h3>
+          <p>Payments arrive in their balance the moment you tap Pay. No routing numbers, no waiting on Monday.</p>
+        </article>
+        <article class="feature">
+          <div class="icon-tile"><span data-icon="split"></span></div>
+          <h3>Fair splits, every time</h3>
+          <p>Split evenly or by item. DumbPay sends the requests and nudges whoever forgets.</p>
+        </article>
+        <article class="feature" id="safety">
+          <div class="icon-tile"><span data-icon="shield"></span></div>
+          <h3>Private by default</h3>
+          <p>Choose who sees each payment. Amounts stay between you and the people you paid.</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section" style="padding-top:0">
+      <div class="section-head">
+        <div class="section-kicker">For shared life</div>
+        <h2>Every tab you share, settled.</h2>
+        <p>Rent with roommates, gas on the long drive, tickets for Friday night. Whoever pays first gets paid back fast.</p>
+      </div>
+      <div class="life-grid">
+        <article class="life-card">
+          <figure class="photo"><img src="/images/photos/life-roommates-kitchen.jpg" alt="Roommates chatting in a sunny kitchen" onerror="this.remove()"></figure>
+          <div class="life-chip"><span data-person="ava-martin" data-size="28"></span>Ava paid you <b>$612.00</b></div>
+          <div class="life-copy"><span>Home</span><strong>Rent and bills, split the same day they land.</strong></div>
+        </article>
+        <article class="life-card">
+          <figure class="photo"><img src="/images/photos/life-road-trip.jpg" alt="Friends on a tailgate at a desert overlook" onerror="this.remove()"></figure>
+          <div class="life-chip"><span data-person="theo-brooks" data-size="28"></span>Gas, day two <b>$18.40</b></div>
+          <div class="life-copy"><span>Trips</span><strong>One running split for the whole trip.</strong></div>
+        </article>
+        <article class="life-card">
+          <figure class="photo"><img src="/images/photos/life-night-out.jpg" alt="Friends walking arm in arm at night" onerror="this.remove()"></figure>
+          <div class="life-chip"><span data-person="zoe-alvarez" data-size="28"></span>Tickets, Friday <b>$45.00</b></div>
+          <div class="life-copy"><span>Nights out</span><strong>Cover the tickets now. Get paid back before the encore.</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="campaign" id="split">
+      <div class="campaign-inner">
+        <figure class="photo photo-dark">
+          <img src="/images/photos/campaign-split-receipt.jpg" alt="Friends reaching for the receipt at the end of a meal" onerror="this.remove()">
+        </figure>
+        <div class="campaign-copy">
+          <div class="section-kicker">Split a bill</div>
+          <h2>One tap at the table. Everyone squared away.</h2>
+          <p>Whoever grabs the check gets paid back before the coats are on.</p>
+          <div class="steps">
+            <div class="step"><b>1</b><div><strong>Enter the total</strong><span>Tip and tax included, or add them as you go.</span></div></div>
+            <div class="step"><b>2</b><div><strong>Pick your people</strong><span>Everyone you just ate with, already in your friends.</span></div></div>
+            <div class="step"><b>3</b><div><strong>Send the requests</strong><span>Each friend gets their share and pays from their balance.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="card">
+      <div class="section-head">
+        <div class="section-kicker">DumbPay Card</div>
+        <h2>Spend your balance anywhere.</h2>
+        <p>A free debit card that draws straight from your DumbPay balance. Freeze it in a tap, see every purchase the moment it happens.</p>
+      </div>
+      <div class="card-section">
+        <div class="card-showcase">
+          <div class="payment-card">
+            <div class="payment-card-top"><span class="wordmark wordmark-light" data-wordmark></span><span class="contactless" data-icon="wifi"></span></div>
+            <div class="card-chip"></div>
+            <div class="payment-card-number">•••• •••• •••• 4821</div>
+            <div class="payment-card-bottom"><span>Maya Chen</span><span>Debit</span></div>
+          </div>
+          <div class="card-caption"><span>No monthly fees</span><span>Freeze anytime</span><span>Instant alerts</span></div>
+        </div>
+        <figure class="photo">
+          <img src="/images/photos/lifestyle-card-market.jpg" alt="A shopper paying with a card at a market stall" onerror="this.remove()">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;padding-bottom:0">
+      <div class="stats">
+        <div><strong>4 sec</strong><span>Typical time for a payment to land</span></div>
+        <div><strong>$0</strong><span>To send from your balance or debit</span></div>
+        <div><strong>3 taps</strong><span>To split a bill with the table</span></div>
+        <div><strong>24/7</strong><span>Card freeze and instant alerts</span></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="cta-inner">
+        <figure class="photo photo-dark"><img src="/images/photos/cta-picnic.jpg" alt="Friends sharing a picnic in a park at golden hour" onerror="this.remove()"></figure>
+        <div class="cta-copy">
+          <h2>Settle up, then stay a while.</h2>
+          <p>Open your DumbPay wallet and clear every shared tab in under a minute.</p>
+          <a href="/demo" class="button button-white">Open the wallet</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="site-footer-brand">
+        <span class="wordmark" data-wordmark></span>
+        <p>Split the bill, keep the friends. A sample payments app by Antihackers.</p>
+      </div>
+      <div><h4>Product</h4><ul><li><a href="/how-it-works">How it works</a></li><li><a href="/how-it-works#split">Split a bill</a></li><li><a href="/card">DumbPay Card</a></li><li><a href="/wallet">Web wallet</a></li></ul></div>
+      <div><h4>Business</h4><ul><li><a href="/business">Get paid with DumbPay</a></li><li><a href="/business#pricing">Pricing</a></li><li><a href="/business#stories">Stories</a></li><li><a href="/help">Business help</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="/help">Help center</a></li><li><a href="/security">Security</a></li><li><a href="/help#fees">Fees</a></li><li><a href="/help#contact">Contact us</a></li></ul></div>
+    </div>
+    <div class="site-footer-legal">
+      <span>© 2026 DumbPay. A sample app by Antihackers. DumbPay is not a bank.</span>
+      <span>Every person, payment and balance here is made up. No real money moves.</span>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/landing.js"></script>
+</body>
+</html>

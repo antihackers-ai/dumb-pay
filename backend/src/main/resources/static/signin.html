@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | DumbPay</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/dumbpay.css">
+</head>
+<body>
+  <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
+  <main class="signin">
+    <section class="signin-visual">
+      <figure class="photo photo-dark">
+        <img src="/images/photos/signin-rooftop.jpg" alt="Friends on a rooftop at dusk sharing a phone" onerror="this.remove()">
+      </figure>
+      <a href="/" class="wordmark wordmark-light" data-wordmark aria-label="DumbPay home"></a>
+      <div class="signin-visual-copy">
+        <h2>Everyone&apos;s even.<br>Nobody&apos;s keeping score.</h2>
+        <p>Pay, request and split with the people you see most.</p>
+      </div>
+    </section>
+    <section class="signin-panel">
+      <form class="signin-form" id="signin-form">
+        <h1>Welcome back</h1>
+        <p>New to DumbPay? <a href="/signup" style="color:var(--brand);font-weight:650">Create an account</a></p>
+        <div class="field">
+          <label for="handle">Username</label>
+          <input class="input" id="handle" name="handle" placeholder="@username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input class="input" id="password" name="password" type="password" placeholder="Your password" autocomplete="current-password" required>
+        </div>
+        <button class="button button-brand button-block" type="submit">Sign in</button>
+        <div class="form-error" id="signin-error" role="alert"></div>
+        <div class="divider">or</div>
+        <a class="button button-ghost button-block" href="/demo">Use the sample account</a>
+        <div class="hint">Sample login: <code>maya-chen</code> / <code>dumbpay</code>. Every account here is made up.</div>
+      </form>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script>
+    DumbPay.hydrateIcons();
+    const nextPath = new URLSearchParams(window.location.search).get("next") || "/wallet";
+    document.getElementById("signin-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const error = document.getElementById("signin-error");
+      error.textContent = "";
+      try {
+        await DumbPay.api("/api/session", {
+          method: "POST",
+          allowAnonymous: true,
+          body: { handle: event.target.handle.value, password: event.target.password.value },
+        });
+        window.location.href = nextPath.startsWith("/") ? nextPath : "/wallet";
+      } catch (failure) {
+        error.textContent = failure.message;
+      }
+    });
+  </script>
+</body>
+</html>

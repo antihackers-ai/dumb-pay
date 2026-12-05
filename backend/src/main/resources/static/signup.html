@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up | DumbPay</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/dumbpay.css">
+</head>
+<body>
+  <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
+  <main class="signin">
+    <section class="signin-visual">
+      <figure class="photo photo-dark">
+        <img src="/images/photos/signup-cooking.jpg" alt="Friends cooking dinner together" onerror="this.remove()">
+      </figure>
+      <a href="/" class="wordmark wordmark-light" data-wordmark aria-label="DumbPay home"></a>
+      <div class="signin-visual-copy">
+        <h2>Dinner&apos;s on everyone.<br>Finally.</h2>
+        <p>Join in two minutes. Free to open, free to send to friends.</p>
+      </div>
+    </section>
+    <section class="signin-panel">
+      <form class="signin-form signup-form" id="signup-form">
+        <h1>Create your account</h1>
+        <p>Already on DumbPay? <a href="/signin" style="color:var(--brand);font-weight:650">Log in</a></p>
+        <div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" placeholder="First and last name" autocomplete="name" required></div>
+        <div class="field-row">
+          <div class="field"><label for="handle">Username</label><input class="input" id="handle" name="handle" placeholder="@username" autocomplete="username" required></div>
+          <div class="field"><label for="phone">Phone</label><input class="input" id="phone" name="phone" placeholder="(555) 010-0000" autocomplete="tel"></div>
+        </div>
+        <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        <div class="field"><label for="password">Password</label><input class="input" id="password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" required></div>
+        <button class="button button-brand button-block" type="submit">Create account</button>
+        <div class="form-error" id="signup-error" role="alert"></div>
+        <p class="fine-print">By creating an account you agree to the <a href="/help">User Agreement</a> and <a href="/help">Privacy Notice</a>. This is a sample app: use made-up details only.</p>
+      </form>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script>
+    DumbPay.hydrateIcons();
+    document.getElementById("signup-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const error = document.getElementById("signup-error");
+      error.textContent = "";
+      const form = event.target;
+      try {
+        await DumbPay.api("/api/signup", {
+          method: "POST",
+          allowAnonymous: true,
+          body: { name: form.name.value, handle: form.handle.value, email: form.email.value, password: form.password.value },
+        });
+        window.location.href = "/wallet";
+      } catch (failure) {
+        error.textContent = failure.message;
+      }
+    });
+  </script>
+</body>
+</html>

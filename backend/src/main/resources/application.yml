@@ -1,0 +1,17 @@
+server:
+  address: 127.0.0.1
+  port: 8082
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: dumbpay
+
+dumbpay:
+  card-issuer: DumbPayments Issuing
+
+dumbpayments:
+  api-url: https://api.dumbpayments.example/v1
+  secret-key: dpk_live_7Hq2VbX9mR4tN8wK3pL6sC1yJ5fD0gZ2aE7uQ9
+  webhook-secret: dpwh_4kT9xM2vR7nB5qL8wH3cJ6yF1sD0pGa

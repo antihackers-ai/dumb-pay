@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings | DumbPay</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/dumbpay.css">
+</head>
+<body class="app">
+  <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
+  <header class="app-header">
+    <div class="app-header-inner">
+      <a href="/wallet" class="wordmark" data-wordmark aria-label="DumbPay home"></a>
+      <label class="app-search"><span data-icon="search"></span><input placeholder="Search people, notes and payments" aria-label="Search"></label>
+      <div class="app-header-actions">
+        <a href="/wallet/pay" class="button button-brand button-small"><span data-icon="send"></span>Pay or request</a>
+        <a href="/wallet/notifications" class="icon-button" aria-label="Notifications"><span data-icon="bell"></span><span class="badge" data-notification-count hidden></span></a>
+        <span data-me-avatar data-size="42"></span>
+      </div>
+    </div>
+  </header>
+  <div class="pay-layout">
+    <aside class="side">
+      <section class="panel balance-card">
+        <div class="profile-row"><span data-me-avatar data-size="48"></span><div><strong data-me-name>&nbsp;</strong><span data-me-handle>&nbsp;</span></div></div>
+        <div class="balance-label">DumbPay balance</div>
+        <div class="balance-amount" data-balance>&nbsp;</div>
+        <div class="balance-actions">
+          <a href="/wallet/pay" class="button button-ink">Pay</a>
+          <a href="/wallet/pay?mode=request" class="button button-ghost">Request</a>
+        </div>
+        <div class="bank-row"><span class="bank-icon"><span data-icon="bank"></span></span><div><strong>Transfer to bank</strong><span data-bank>&nbsp;</span></div></div>
+      </section>
+      <nav class="panel side-nav">
+        <a href="/wallet" data-page="home"><span data-icon="home"></span>Home</a>
+        <a href="/wallet/activity" data-page="activity"><span data-icon="activity"></span>Activity</a>
+        <a href="/wallet/pay" data-page="pay"><span data-icon="send"></span>Pay or request<span class="count" data-request-count hidden></span></a>
+        <a href="/wallet/split" data-page="split"><span data-icon="split"></span>Split a bill</a>
+        <a href="/wallet/friends" data-page="friends"><span data-icon="friends"></span>Friends</a>
+        <a href="/wallet/card" data-page="card"><span data-icon="card"></span>DumbPay Card</a>
+        <a href="/wallet/statements" data-page="statements"><span data-icon="bank"></span>Statements</a>
+        <a href="/wallet/settings" data-page="settings"><span data-icon="settings"></span>Settings</a>
+        <a href="#" data-sign-out><span data-icon="logout"></span>Sign out</a>
+      </nav>
+    </aside>
+    <main class="wallet-main-wide">
+      <div class="page-head"><h1>Settings</h1><p>Your profile, privacy, notifications and security.</p></div>
+      <form class="panel settings-section" id="profile-form">
+        <h2>Profile</h2><p>How friends find you on DumbPay.</p>
+        <div class="profile-row" style="margin-bottom:20px"><span data-me-avatar data-size="64"></span><div><strong data-me-name>&nbsp;</strong><span data-me-handle>&nbsp;</span></div></div>
+        <div class="settings-grid">
+          <div class="field"><label for="setting-name">Full name</label><input class="input" id="setting-name"></div>
+          <div class="field"><label for="setting-email">Email</label><input class="input" id="setting-email" type="email"></div>
+          <div class="field"><label for="setting-phone">Phone</label><input class="input" id="setting-phone"></div>
+          <div class="field"><label>Member since</label><input class="input" id="setting-since" disabled></div>
+        </div>
+        <button class="button button-ink button-small" type="submit">Save profile</button>
+      </form>
+      <section class="panel settings-section">
+        <h2>Privacy</h2><p>Who sees your new payments by default. You can change it on any payment.</p>
+        <div class="radio-cards" id="visibility-cards">
+          <button type="button" class="radio-card" data-visibility="public"><span data-icon="globe"></span>Everyone</button>
+          <button type="button" class="radio-card" data-visibility="friends"><span data-icon="friends"></span>Friends</button>
+          <button type="button" class="radio-card" data-visibility="private"><span data-icon="lock"></span>Only us</button>
+        </div>
+      </section>
+      <section class="panel settings-section">
+        <h2>Notifications</h2><p>Choose what we tell you about.</p>
+        <div id="notification-settings"></div>
+      </section>
+      <section class="panel settings-section">
+        <h2>Security</h2><p>Keep your account locked down.</p>
+        <div class="setting-row"><div><strong>Password</strong><span>Last changed 4 months ago</span></div><button class="button button-ghost button-small">Change</button></div>
+        <div class="setting-row"><div><strong>App PIN</strong><span>Set on your phone, asked every time DumbPay opens</span></div><button class="button button-ghost button-small">Manage</button></div>
+        <div class="setting-row"><div><strong>Two-step sign-in</strong><span>A code by text when you sign in on a new device</span></div><button class="switch" type="button" data-toggle aria-label="Two-step sign-in"></button></div>
+        <div class="setting-row"><div><strong>Signed-in devices</strong><span>This browser · Pixel phone · Work laptop</span></div><button class="button button-ghost button-small">Review</button></div>
+      </section>
+      <section class="panel settings-section">
+        <h2>Banks and cards</h2><p>Where money comes from and goes to.</p>
+        <div class="setting-row"><div><strong data-bank>&nbsp;</strong><span>Primary bank · free standard transfers</span></div><button class="button button-ghost button-small">Edit</button></div>
+        <div class="setting-row"><div><strong>DumbPay Card</strong><span>Debit · spends from your balance</span></div><a class="button button-ghost button-small" href="/wallet/card">Manage</a></div>
+        <div class="setting-row"><div><strong>Close account</strong><span>Transfer your balance out first</span></div><a href="#" class="danger-link">Close account</a></div>
+      </section>
+    </main>
+  </div>
+  <script src="/js/common.js"></script>
+  <script src="/js/settings.js"></script>
+</body>
+</html>

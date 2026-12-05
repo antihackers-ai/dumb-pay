@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DumbPay Card | DumbPay</title>
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/dumbpay.css">
+</head>
+<body class="app">
+  <div class="sample-banner"><strong>SAMPLE</strong> DumbPay isn&apos;t a real payments app. It&apos;s an Antihackers demo with security mistakes left in on purpose. No real money moves. Don&apos;t enter real details.</div>
+  <header class="app-header">
+    <div class="app-header-inner">
+      <a href="/wallet" class="wordmark" data-wordmark aria-label="DumbPay home"></a>
+      <label class="app-search"><span data-icon="search"></span><input placeholder="Search people, notes and payments" aria-label="Search"></label>
+      <div class="app-header-actions">
+        <a href="/wallet/pay" class="button button-brand button-small"><span data-icon="send"></span>Pay or request</a>
+        <a href="/wallet/notifications" class="icon-button" aria-label="Notifications"><span data-icon="bell"></span><span class="badge" data-notification-count hidden></span></a>
+        <span data-me-avatar data-size="42"></span>
+      </div>
+    </div>
+  </header>
+  <div class="pay-layout">
+    <aside class="side">
+      <section class="panel balance-card">
+        <div class="profile-row"><span data-me-avatar data-size="48"></span><div><strong data-me-name>&nbsp;</strong><span data-me-handle>&nbsp;</span></div></div>
+        <div class="balance-label">DumbPay balance</div>
+        <div class="balance-amount" data-balance>&nbsp;</div>
+        <div class="balance-actions">
+          <a href="/wallet/pay" class="button button-ink">Pay</a>
+          <a href="/wallet/pay?mode=request" class="button button-ghost">Request</a>
+        </div>
+        <div class="bank-row"><span class="bank-icon"><span data-icon="bank"></span></span><div><strong>Transfer to bank</strong><span data-bank>&nbsp;</span></div></div>
+      </section>
+      <nav class="panel side-nav">
+        <a href="/wallet" data-page="home"><span data-icon="home"></span>Home</a>
+        <a href="/wallet/activity" data-page="activity"><span data-icon="activity"></span>Activity</a>
+        <a href="/wallet/pay" data-page="pay"><span data-icon="send"></span>Pay or request<span class="count" data-request-count hidden></span></a>
+        <a href="/wallet/split" data-page="split"><span data-icon="split"></span>Split a bill</a>
+        <a href="/wallet/friends" data-page="friends"><span data-icon="friends"></span>Friends</a>
+        <a href="/wallet/card" data-page="card"><span data-icon="card"></span>DumbPay Card</a>
+        <a href="/wallet/statements" data-page="statements"><span data-icon="bank"></span>Statements</a>
+        <a href="/wallet/settings" data-page="settings"><span data-icon="settings"></span>Settings</a>
+        <a href="#" data-sign-out><span data-icon="logout"></span>Sign out</a>
+      </nav>
+    </aside>
+    <main>
+      <div class="page-head"><h1>DumbPay Card</h1><p>Your debit card spends straight from your DumbPay balance.</p></div>
+      <div class="card-page">
+        <div>
+          <section class="panel">
+            <div class="card-stage">
+              <div class="payment-card">
+                <div class="payment-card-top"><span class="wordmark wordmark-light" data-wordmark></span><span class="contactless" data-icon="wifi"></span></div>
+                <div class="card-chip"></div>
+                <div class="payment-card-number" id="card-number">•••• •••• •••• ••••</div>
+                <div class="payment-card-bottom"><span id="card-holder">&nbsp;</span><span id="card-expiry">Debit</span></div>
+              </div>
+            </div>
+            <div class="card-hero">
+              <div class="card-controls">
+                <h2>Ready to spend</h2>
+                <p>Tap to pay in stores or use the details online.</p>
+              </div>
+              <div class="row">
+                <button class="button button-ink button-small" id="reveal-card"><span data-icon="eye"></span>Show details</button>
+                <button class="button button-ghost button-small" id="freeze-card"><span data-icon="snow"></span>Freeze card</button>
+              </div>
+            </div>
+            <div class="card-stats">
+              <div><span>Spent this month</span><strong id="card-spent">$0.00</strong></div>
+              <div><span>Purchases</span><strong id="card-count">0</strong></div>
+              <div><span>Available</span><strong data-balance-plain>$0.00</strong></div>
+            </div>
+          </section>
+          <section class="panel" style="margin-top:16px;overflow:hidden">
+            <div class="feed-head" style="padding-bottom:16px"><h2>Card activity</h2></div>
+            <div id="card-activity"></div>
+          </section>
+        </div>
+        <aside class="side" style="position:static">
+          <section class="panel panel-pad">
+            <div class="panel-title"><h3>Add money</h3></div>
+            <p class="muted" style="font-size:13.5px;margin-bottom:14px">Move money from your bank to your DumbPay balance.</p>
+            <form id="topup-form">
+              <div class="field"><label for="topup-amount">Amount</label><input class="input numeric" id="topup-amount" inputmode="decimal" value="50.00"></div>
+              <button class="button button-brand button-block" type="submit">Add money</button>
+              <div class="form-error" id="topup-error" role="alert"></div>
+            </form>
+          </section>
+          <section class="panel promo card-banner">
+            <figure class="photo"><img src="/images/photos/card-lifestyle-commute.jpg" alt="A customer tapping a card at a café counter" onerror="this.remove()"></figure>
+            <div class="promo-copy">
+              <strong>Tap, pay, done.</strong>
+              <p>Contactless everywhere you see the symbol. Alerts land before the receipt prints.</p>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <script src="/js/common.js"></script>
+  <script src="/js/card.js"></script>
+</body>
+</html>
